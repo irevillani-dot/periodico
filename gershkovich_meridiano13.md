@@ -2,13 +2,15 @@
 
 **Il paese è al 172º posto su 180 nella classifica della libertà di stampa. Evan Gershkovich, sedici mesi in una prigione russa, racconta che cosa è cambiato**
 
-Il 9 novembre *Novaja Gazeta*, il più antico giornale indipendente russo, ha chiuso dopo 33 anni. Un mese prima l'FSB, il servizio di sicurezza russo erede del KGB, aveva arrestato per spionaggio un corrispondente giapponese, che oggi è nel carcere moscovita di Lefortovo. Nella classifica della libertà di stampa di Reporter senza frontiere (RSF) la Russia è al 172º posto su 180, il peggiore da quando esiste l'indice.
+Il 9 novembre *Novaja Gazeta*, il più longevo giornale indipendente russo, ha chiuso dopo 33 anni. Un mese prima l'FSB, il servizio di sicurezza russo erede del KGB, aveva arrestato per spionaggio un corrispondente giapponese, che oggi è nel carcere moscovita di Lefortovo. Nella classifica della libertà di stampa di Reporter Senza Frontiere la Russia è al 172º posto su 180, il peggiore da quando esiste l'indice.
 
-RSF conta 36 giornalisti detenuti nel paese. Nessuno, «nemmeno quelli in esilio», è al riparo da accuse gravi fondate su leggi «draconiane», sostiene l'organizzazione. Dall'invasione dell'Ucraina, aggiunge, quasi tutti i media indipendenti sono stati vietati, bloccati o dichiarati «agenti stranieri».
+Reporter Senza Frontiere conta 36 giornalisti detenuti nel paese. Nessuno, «nemmeno quelli in esilio», è al riparo da accuse gravi fondate su leggi «draconiane», sostiene l'organizzazione. Dall'invasione dell'Ucraina, aggiunge, quasi tutti i media indipendenti sono stati vietati, bloccati o dichiarati «agenti stranieri».
 
 ## Dagli «agenti stranieri» alla censura di guerra
 
-La stretta è cominciata prima della guerra. Dal 2017 la legge sugli «agenti stranieri», nata per le organizzazioni che ricevono fondi dall'estero, si applica anche ai media. Chi finisce nell'elenco deve dichiararlo in ogni contenuto che pubblica e rendere conto allo Stato delle proprie finanze. È uno status che secondo RSF comporta «pesanti ostacoli burocratici e rischi legali», e un modello che da allora ha fatto scuola nella regione, dalla Georgia al Kirghizistan.
+La stretta è cominciata prima della guerra. La legge sugli «agenti stranieri» nacque nel 2012 per le organizzazioni non governative che ricevevano fondi dall'estero. Nel 2017 fu estesa ai media e nel 2019 ai singoli giornalisti. Dal 2022 non serve più nemmeno un finanziamento: basta essere considerati «sotto influenza straniera».
+
+Chi finisce nell'elenco deve dichiararlo in ogni contenuto che pubblica, post sui social compresi, e rendere conto allo Stato delle proprie finanze. Dal 2024 non può più raccogliere pubblicità né candidarsi alle elezioni, e dal 2025 gli è vietata ogni attività educativa. Reporter Senza Frontiere parla di uno status che comporta «pesanti ostacoli burocratici e rischi legali» e ha contato quasi 500 tra giornalisti e testate che lo hanno ricevuto. Per le redazioni più scomode c'è un gradino ulteriore, quello di «organizzazione indesiderata», che rende un reato collaborare con loro, finanziarle o anche solo citarle. È toccato, tra gli altri, a *Meduza*. Il modello ha fatto scuola nella regione, dalla Georgia al Kirghizistan.
 
 Con l'invasione è arrivata la censura di guerra. Nel marzo 2022 la Russia ha approvato una legge che punisce con pene fino a quindici anni le «informazioni false» sull'esercito. Molte redazioni si sono trasferite all'estero. A Riga lavorano oggi *Meduza* e *Novaja Gazeta Evropa*, fondata nel 2022 da alcuni ex redattori del giornale.
 
