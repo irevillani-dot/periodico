@@ -2,7 +2,7 @@
 
 **Il paese è al 172º posto su 180 nella classifica della libertà di stampa. Evan Gershkovich, sedici mesi in una prigione russa, racconta che cosa è cambiato**
 
-Per la stampa russa è il momento più buio dalla fine dell'Unione Sovietica. Nella classifica di Reporter Senza Frontiere il paese è al 172º posto su 180, il peggiore da quando esiste l'indice. Dietro quel numero ci sono 36 giornalisti in carcere, un giornale storico che ha appena chiuso e un corrispondente straniero rinchiuso con l'accusa di spionaggio.
+Per i giornalisti la Russia non era così pericolosa dalla fine dell'Unione Sovietica. Nella classifica di Reporter Senza Frontiere il paese è al 172º posto su 180, il peggiore da quando esiste l'indice. Dietro quel numero ci sono 36 giornalisti in carcere, un giornale storico che ha appena chiuso e un corrispondente straniero rinchiuso con l'accusa di spionaggio.
 
 Il 9 novembre *Novaja Gazeta*, il più longevo giornale indipendente russo, ha chiuso dopo 33 anni. Un mese prima l'FSB, il servizio di sicurezza russo, aveva arrestato un corrispondente giapponese, che oggi è nel carcere moscovita di Lefortovo. Nessun giornalista, «nemmeno quelli in esilio», è al riparo da accuse gravi fondate su leggi «draconiane», sostiene Reporter Senza Frontiere. Dall'invasione dell'Ucraina, aggiunge l'organizzazione, quasi tutti i media indipendenti sono stati vietati, bloccati o dichiarati «agenti stranieri».
 
