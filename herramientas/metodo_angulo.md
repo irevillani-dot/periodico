@@ -40,6 +40,7 @@ Recortó casi todo el bloque europeo (Kallas, el mecanismo de consulta, el *Fina
 5. ¿Hay reacción o respuesta? Añadirla.
 6. El mecanismo de causa y efecto va arriba; lo accesorio, al final. Se cierra con la cita más fuerte.
 7. ¿Se puede leer dentro de un mes? La tesis es la explicación, no el episodio de la semana; el episodio es un ejemplo.
+8. ¿Sigue siendo la tesis del artículo de base? En migración, el primer borrador se fue al contraste «prometen y no deportan» y se llenó de cifras. La autora lo devolvió al enfoque del *New Yorker*: los líderes imitan a Trump y por qué (el éxodo venezolano). El ángulo propio añade un caso o una explicación (República Dominicana y Haití), no sustituye la tesis. Las cifras son secundarias: tres o cuatro en toda la pieza, las que explican algo.
 
 # Cómo ordena el editor la pieza (lección de Nord Stream)
 
