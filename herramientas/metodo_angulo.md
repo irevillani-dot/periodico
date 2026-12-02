@@ -39,6 +39,7 @@ Recortó casi todo el bloque europeo (Kallas, el mecanismo de consulta, el *Fina
 4. Hechos de las fuentes locales, voces del artículo de base.
 5. ¿Hay reacción o respuesta? Añadirla.
 6. El mecanismo de causa y efecto va arriba; lo accesorio, al final. Se cierra con la cita más fuerte.
+7. ¿Se puede leer dentro de un mes? La tesis es la explicación, no el episodio de la semana; el episodio es un ejemplo.
 
 # Cómo ordena el editor la pieza (lección de Nord Stream)
 
