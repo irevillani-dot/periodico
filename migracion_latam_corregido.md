@@ -8,7 +8,7 @@ En Argentina, el presidente Javier Milei ha multiplicado las redadas contra extr
 
 ## Milei y Kast, a imagen de Washington
 
-Cuando el Gobierno argentino endureció su ley migratoria en 2025, su portavoz lo presentó como la forma de «volver a hacer a la Argentina grande otra vez». La prensa del país llama ya «el ICE argentino» a las nuevas unidades de seguridad migratoria, por la agencia que ejecuta las deportaciones de Trump. «Da casi la sensación de que el Gobierno intenta ser un espejo de Estados Unidos», dice a *The New Yorker* Gabriela Liguori, directora de una organización de apoyo a migrantes.
+Cuando el Gobierno argentino endureció su ley migratoria en 2025, su portavoz lo presentó como la forma de «volver a hacer a la Argentina grande otra vez». La prensa del país llama «el ICE argentino» a las nuevas unidades de seguridad migratoria, por la agencia que ejecuta las deportaciones de Trump. «Da casi la sensación de que el Gobierno intenta ser un espejo de Estados Unidos», dice a *The New Yorker* Gabriela Liguori, directora de una organización de apoyo a migrantes.
 
 En Chile, el presidente José Antonio Kast hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña. Nada más asumir el cargo, posó en la frontera con Perú mientras excavadoras del Ejército abrían una zanja para frenar a los migrantes, relata *The Economist*.
 
