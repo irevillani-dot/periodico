@@ -8,7 +8,7 @@ Dos avisos antes de publicar. La verificación solo se pudo hacer de verdad cont
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 812 | 842 |
+| Cuerpo | 812 | 857 |
 | Citas | 138 palabras, 17,0% | 139 palabras, 16,5% |
 | Frases de más de 30 palabras | 2 (§5 y §8, 32) | 0 |
 | Dos puntos | 0 | 0 |
@@ -79,6 +79,10 @@ La corregida sube 30 palabras: los recortes quitan 25, pero las correcciones de 
 - **§8, Undurraga**: su cita sigue en el reportaje con «Pero a medida que la economía empeora, el desempleo ha ocupado su lugar». Él explica así que el apoyo a Kast se desinfla.
 - **Fuentes**: *The New Yorker* se nombra tres veces, pero sostiene ocho de las trece citas (107 de las 139 palabras entrecomilladas). Chile (§4 y §11), las cifras del éxodo (§6) y el Mercosur (§7) van sin medio: es donde se puede variar.
 - **Ladillos 1 y 3**: ver abajo.
+
+## Estructura: cambio aplicado después, a propuesta de la autora
+
+El resultado de Kast y «una metáfora» suben al párrafo de Chile (§4), con una frase sobre los obstáculos para imitar a Trump. Chile queda en un solo bloque, el tercer ladillo vuelve a cubrir solo República Dominicana y la pieza cierra con Werik. Para compensar la extensión se recorta el inciso de Colombia (−11). Lo que sigue es la propuesta anterior del redactor jefe, que queda descartada.
 
 ## Estructura: propuesta de reorganización (no aplicada)
 
