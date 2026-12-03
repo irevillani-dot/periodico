@@ -12,7 +12,7 @@ Cuando el Gobierno argentino endureció su ley migratoria en 2025, su portavoz l
 
 En Chile, el presidente José Antonio Kast hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña. Nada más asumir el cargo, posó en la frontera con Perú mientras excavadoras del Ejército abrían una zanja para frenar a los migrantes, relata *The Economist*.
 
-Kast había prometido en campaña expulsar a 330.000 extranjeros irregulares. Su Gobierno, sin embargo, ha deportado a unos 2.000 en sus primeros ocho meses. Durante buena parte de ese tiempo, Chile careció de relaciones consulares con Venezuela, el país de origen de la mayoría de esos irregulares. A los dos meses de llegar a La Moneda, el presidente dijo que expulsarlos de inmediato era «una metáfora», recuerda la radio chilena BioBioChile. Medio año después, su Gobierno negó ante el Senado que esa promesa hubiera existido.
+Kast había prometido en campaña expulsar a 330.000 extranjeros irregulares. Su Gobierno, sin embargo, ha deportado a unos 2.000 en sus primeros ocho meses. Chile tardó meses en recuperar las relaciones consulares con Venezuela, el país de origen de la mayoría de esos irregulares. A los dos meses de llegar a La Moneda, el presidente dijo que expulsarlos de inmediato era «una metáfora», recuerda la radio chilena BioBioChile. Medio año después, su Gobierno negó ante el Senado que esa promesa hubiera existido.
 
 ## El éxodo venezolano cambió el debate
 
