@@ -8,15 +8,14 @@ Dos avisos antes de publicar. La verificación solo se pudo hacer de verdad cont
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 812 | 836 |
-| Citas | 138 palabras, 17,0% | 139 palabras, 16,6% |
-| Frases de más de 30 palabras | 2 (§5 y §8, 32) | 1 (§4, 31) |
+| Cuerpo | 812 | 842 |
+| Citas | 138 palabras, 17,0% | 139 palabras, 16,5% |
+| Frases de más de 30 palabras | 2 (§5 y §8, 32) | 0 |
 | Dos puntos | 0 | 0 |
 | Comas antes de «y» entre oraciones | 0 | 0 |
 
-La corregida sube 24 palabras: los recortes quitan 25, pero las correcciones de raccord y de fuente suman 49 netas (cargos, antecedentes, la frase de Rivadeneyra, el periodo de la cifra de Chile). Si quieres volver a unas 810, hay dos recortes más que no he marcado: el inciso «que durante décadas había visto a sus ciudadanos refugiarse en Venezuela» (−11, §6) y «tras redadas en mercados y controles de carretera» (−8, §10) si no aparece en la crónica de Efe.
+La corregida sube 30 palabras: los recortes quitan 25, pero las correcciones de raccord y de fuente suman 49 netas (cargos, antecedentes, la frase de Rivadeneyra, el periodo de la cifra de Chile). Si quieres volver a unas 810, hay dos recortes más que no he marcado: el inciso «que durante décadas había visto a sus ciudadanos refugiarse en Venezuela» (−11, §6) y «tras redadas en mercados y controles de carretera» (−8, §10) si no aparece en la crónica de Efe.
 
-La frase de §4 pasa a 31 palabras al añadir el cargo de Kast.
 
 ## Cambios aplicados
 
@@ -33,6 +32,9 @@ La frase de §4 pasa a 31 palabras al añadir el cargo de Kast.
 - §8: «con pocas pruebas» es lo único que sostiene la revista. «Unió ambas preocupaciones» queda como lectura propia, en frase aparte.
 - §9: «ha expulsado a cientos de miles de personas» → «ha practicado cientos de miles de repatriaciones». *Acento* cuenta repatriaciones. Sin cifra.
 - §11: «apenas ha superado los 2.000» → «ha deportado a unos 2.000», «en sus primeros ocho meses de mandato».
+
+**Matiz pedido por la autora (añadido tras la revisión)**
+- §4: Kast «convirtió la inmigración en el centro de su campaña» → «hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña». *The New Yorker* dice «centerpiece», pero la prensa chilena e internacional describe tres ejes (seguridad, migración y economía) y los sondeos ponen la delincuencia muy por delante. La frase se parte en dos.
 
 **España**
 - §2: «Ese discurso ha llegado también a España, donde Vox prometió expulsiones en la campaña de las últimas elecciones generales». Las elecciones fueron el 29 de noviembre. Va sin fecha ni resultados.

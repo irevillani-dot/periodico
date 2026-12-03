@@ -10,7 +10,7 @@ En Argentina, Javier Milei ha multiplicado las redadas en barrios obreros. Keiko
 
 Cuando el Gobierno argentino endureció por decreto su ley migratoria, en 2025, lo presentó como la forma de «hacer a Argentina grande de nuevo», recogió la radio pública estadounidense NPR. Desde entonces difunde sus operativos en vídeos con agentes armados y detenidos esposados. «De repente oímos todo este discurso sobre “terrorismo”, “seguridad” y “defender Argentina”», cuenta a *The New Yorker* Gabriela Liguori, directora de Caref, una organización de apoyo a migrantes. «Da casi la sensación de que el Gobierno intenta ser un espejo de Estados Unidos», añade.
 
-En Chile, el presidente José Antonio Kast convirtió la inmigración en el centro de su campaña y fijó una cuenta atrás pública para que los extranjeros sin papeles abandonaran el país. Ya en el cargo, anunció la construcción de barreras físicas en la frontera norte.
+En Chile, el presidente José Antonio Kast hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña. También fijó una cuenta atrás pública para que los extranjeros sin papeles abandonaran el país. Ya en el cargo, anunció la construcción de barreras físicas en la frontera norte.
 
 ## El éxodo venezolano cambió el debate
 
