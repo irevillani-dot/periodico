@@ -26,4 +26,4 @@ La derecha ganó las siete elecciones presidenciales celebradas en la región en
 
 El rechazo a los migrantes, con todo, no siempre ha necesitado el ejemplo de Washington. El presidente de República Dominicana, Luis Abinader, ordenó en octubre de 2024 la deportación masiva de haitianos sin papeles, meses antes de que Trump regresara a la Casa Blanca. Werik, un joven haitiano, contó a la agencia Efe que pasó tres días detenido «sin bañarme, sin comer, sin nada».
 
-Esa política «está ganando elecciones, pero puede que no arregle los mayores problemas de la región», advierte *The Economist*. El diario venezolano *El Nacional* la llama «ola antimigratoria». La investigadora Carolina Moreno describe las deportaciones de Colombia, en el diario *El Espectador*, como «el teatro de la mano dura».
+La política trumpista «está ganando elecciones, pero puede que no arregle los mayores problemas de la región», advierte *The Economist*. El diario venezolano *El Nacional* la llama «ola antimigratoria». La investigadora Carolina Moreno describe las deportaciones de Colombia, en el diario *El Espectador*, como «el teatro de la mano dura».
