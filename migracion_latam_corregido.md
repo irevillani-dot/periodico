@@ -10,7 +10,7 @@ En Argentina, el presidente Javier Milei ha multiplicado las redadas contra extr
 
 Cuando el Gobierno argentino endureció su ley migratoria en 2025, su portavoz lo presentó como la forma de «volver a hacer a la Argentina grande otra vez». La prensa del país llama «el ICE argentino» a las nuevas unidades de seguridad migratoria, por la agencia que ejecuta las deportaciones de Trump. «Da casi la sensación de que el Gobierno intenta ser un espejo de Estados Unidos», dice a *The New Yorker* Gabriela Liguori, directora de una organización de apoyo a migrantes.
 
-En Chile, el presidente José Antonio Kast hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña. Nada más asumir el cargo, posó en la frontera con Perú mientras excavadoras del Ejército abrían una zanja para frenar a los migrantes, relata *The Economist*.
+En Chile, el presidente José Antonio Kast hizo de la inmigración, junto a la seguridad, uno de los ejes de su campaña. Nada más asumir el cargo, apareció en la frontera con Perú junto a las excavadoras del Ejército que abrían una zanja para frenar a los migrantes, relata *The Economist*.
 
 Kast había prometido en campaña expulsar a 330.000 extranjeros irregulares. Su Gobierno, sin embargo, ha deportado a unos 2.000 en sus primeros ocho meses. Chile tardó meses en recuperar las relaciones consulares con Venezuela, el país de origen de la mayoría de esos irregulares. A los dos meses de llegar a La Moneda, el presidente dijo que expulsarlos de inmediato era «una metáfora», recuerda la radio chilena BioBioChile. Medio año después, su Gobierno negó ante el Senado que esa promesa hubiera existido.
 
@@ -22,7 +22,7 @@ Dos motivos explican que esa acogida se convirtiera en rechazo. El primero fue l
 
 El segundo motivo fue el clima social. Los venezolanos llegaron a economías frágiles y a ciudades donde la delincuencia ya inquietaba a sus habitantes. La derecha de la región había respaldado durante años a los exiliados venezolanos por su oposición al chavismo. En ese clima, sin embargo, muchos de sus candidatos pasaron a hacer campaña contra la inmigración, señala el Mixed Migration Centre, un organismo de investigación sobre migraciones. Esos dirigentes empezaron a culpar a los recién llegados de problemas muy diversos «con pocas pruebas», apunta *The New Yorker*.
 
-## Trump, modelo y aliado de la nueva derecha
+## El modelo Trump y sus límites
 
 La derecha ganó las siete elecciones presidenciales celebradas en la región en el año y medio posterior al regreso de Trump a la Casa Blanca, contabiliza *The Economist*. El giro se produce, explica el semanario, porque «los votantes están hartos» y porque las prioridades de Trump –las bandas criminales y la inmigración ilegal– inquietan también a muchos latinoamericanos. Los aspirantes a presidente, añade, copian buena parte del estilo político de Trump «porque creen que les ayudará a ganar».
 
