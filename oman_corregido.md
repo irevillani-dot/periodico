@@ -22,7 +22,7 @@ La geografía no es lo único que lo distingue. Omán miró durante siglos al Í
 
 La guerra, aun así, ha alcanzado a Omán. En marzo, varios drones incendiaron depósitos de combustible en los puertos de Duqm y Salalah y mataron a dos trabajadores extranjeros en Sohar. Teherán negó ser el autor, pero los ataques pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», sostiene Aftandilian. El centro marítimo que lidera la Marina estadounidense avisa ahora de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
 
-## La neutralidad que incomoda a los vecinos
+## El diálogo con Teherán divide al Golfo
 
 Omán responde con lo que su prensa oficial llama «neutralidad positiva». El país deja que Estados Unidos use sus puertos y mantiene relaciones cordiales con Irán, lo que le ha permitido mediar entre Washington y Teherán. El columnista Yahya al Aufi se pregunta en el diario *Oman Observer* si una política exterior «basada en la neutralidad, la ética y los principios humanitarios» puede seguir siendo eficaz.
 

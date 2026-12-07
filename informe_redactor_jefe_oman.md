@@ -21,7 +21,7 @@ No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos 
 | Resumen de lo ocurrido | §3: la guerra, la restricción del paso y las cifras |
 | Contexto · **Un mapa económico redibujado** | §4-§5: Catar, Arabia Saudí y Emiratos, Dubái y el plan emiratí «cero Ormuz» |
 | Ampliación · **Omán, la excepción del Golfo** | §6-§8: los puertos, la historia y el ibadismo, la guerra en aguas omaníes |
-| Argumento central · **La neutralidad que incomoda a los vecinos** | §9-§11: neutralidad y mediación, la propuesta de Albusaidi, Ormuz y Doha |
+| Argumento central · **El diálogo con Teherán divide al Golfo** | §9-§11: neutralidad y mediación, la propuesta de Albusaidi, Ormuz y Doha |
 | Otras partes y cierre | §12-§14: Washington, Baréin y Kuwait, y Al-Saif |
 
 Los vecinos pasan de cuatro párrafos a dos y Omán entra en §6. Los ladillos van sin comillas, como los publica Mario. Titular y subtítulo no se tocan, salvo el punto final del subtítulo.
