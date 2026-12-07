@@ -6,8 +6,8 @@
 
 | | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 879 |
-| Citas | 60 palabras · 6,5% | 157 palabras · 17,9% |
+| Cuerpo | 922 (sobran 22) | 898 |
+| Citas | 60 palabras · 6,5% | 158 palabras · 17,6% |
 | Frases de más de 30 palabras | 13 | 2 (31 palabras, las dos con cita) |
 
 En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
@@ -18,7 +18,7 @@ Omán entraba en §5, desaparecía tres párrafos (Dubái) y volvía en §9. La 
 
 1. **Catar y Dubái, los más golpeados**: Catar, Arabia Saudí y Emiratos, Dubái.
 2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos, la neutralidad y el frente de Musandam.
-3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Arabia Saudí, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
+3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
 
 **Entrada y cierre.** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho, contado en tres frases, y lo enlaza con la cita de *The Economist*: a Omán «le toca a menudo limpiar los destrozos». Cierra con Al-Saif («Hay que entenderse con todos los vecinos»).
 
@@ -35,7 +35,7 @@ Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, sal
 
 ## Citas añadidas (todas de las fuentes que pasó la autora)
 
-Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozos», Al Said dos veces y Trump (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Aftandilian (Arab Center de Washington), Yahya al Aufi (*Oman Observer*, prensa omaní) y la tribuna de *Asharq Al-Awsat*.
+Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozos», Al Said dos veces y Trump (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Aftandilian (Arab Center de Washington), Yahya al Aufi (*Oman Observer*, prensa omaní) y el ministro emiratí Thani Al Zeyoudi sobre «cero Ormuz».
 
 ## Pendientes de la autora (no se tocan)
 
@@ -44,14 +44,14 @@ Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozo
 - **Aramco y Duqm**: la pieza de *The National* no aparece; el dato está en *The Economist*. Se ha quitado la atribución.
 - **Al Jazeera**: la pieza no aparece; *The Economist* dice lo mismo.
 - ***Kuwait Times***: la cita, sin verificar. El titular de *Al-Seyassah* se ha recortado.
-- ***Asharq Al-Awsat***: faltan autor y fecha. La tribuna es anterior a julio. El «corredor paralelo» omaní aparece sin presentar.
+- ***Asharq Al-Awsat***: la tribuna se ha recortado. Es anterior a julio, no tiene autor ni fecha y da por conocido un «corredor paralelo» omaní sin presentar.
+- **«Cero Ormuz»**: es el plan de Emiratos. La cita de Al Zeyoudi sale del resumen de la búsqueda: hay que confirmar el medio (*The National*, 17 de junio, o Bloomberg), la fecha y el cargo.
 - **«Gran Teherán»** y las demás citas del *Financial Times* salen de la traducción de *Expansión*: conviene cotejarlas con el original inglés.
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.
 - **Subtítulo**: «cierre del estrecho» no es exacto. Bloomberg cuenta que en noviembre las exportaciones se acercaron al nivel de preguerra.
-- ***Financial Times*** sale cuatro veces y *The Economist* tres. Si hay otra fuente para el 42% de Catar, conviene cambiarla.
+- ***Financial Times*** y *The Economist* salen tres veces cada uno. Si hay otra fuente para el 42% de Catar, conviene cambiarla.
 
 ## Recortes aún posibles (para bajar hacia 800)
 
 - §11: el párrafo de la contribución voluntaria y el peaje iraní (−34 palabras), si no se confirma la pieza de Al Jazeera.
-- §12: la tribuna de *Asharq Al-Awsat* (−30 palabras), anterior a julio y con el «corredor paralelo» sin presentar.
 - §7: «La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm.» (−14 palabras)
