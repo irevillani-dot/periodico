@@ -26,10 +26,10 @@ Omán responde con lo que su prensa oficial llama «neutralidad positiva». El p
 
 El Gobierno omaní mantiene la apuesta. Su ministro de Exteriores, Badr Albusaidi, propuso en octubre en Cambridge un pacto de no agresión entre las seis monarquías del Golfo, Irak e Irán. Una arquitectura de seguridad que excluya a Irán y a Irak sería «intrínsecamente inestable», dijo, en un discurso que recoge el diario emiratí *Gulf News*. Presentar a Irán como la amenaza ha sido, añadió, «la más dañina de las prioridades impuestas a la región desde fuera».
 
-Para Ormuz, Omán negocia con Teherán un corredor provisional y propone que los barcos paguen una contribución voluntaria, como en el estrecho de Malaca. Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera. Albusaidi se reunió este fin de semana con su homólogo iraní, Abbas Araghchi. Ambos hablaron «con franqueza», escribió el ministro omaní en X.
+Para Ormuz, Omán negocia con Teherán un corredor provisional y propone que los barcos paguen una contribución voluntaria, como en el estrecho de Malaca. Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera.
 
 Washington considera a Omán demasiado próximo a Teherán y lo apartó de la mediación, relata el digital *Al-Monitor*. El presidente estadounidense, Donald Trump, llegó a amenazarlo. «Si Omán se interpone, los vamos a reventar a bombazos», advirtió.
 
-El recelo se extiende a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido «ataques aéreos iraníes traicioneros», Araghchi visitaba Omán, destacó *Kuwait Times*.
+El recelo se extiende a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido «ataques aéreos iraníes traicioneros», el ministro de Exteriores iraní, Abbas Araghchi, visitaba Omán, destacó *Kuwait Times*. Kuwait denunció unos ataques «repetidos y criminales» que, advirtió, socavan los esfuerzos diplomáticos, recoge el mismo diario.
 
 Aun así, en el Golfo hay quien da la razón a Omán. «Nada puede reemplazar a Ormuz; es una cuestión de geografía», dice al *Financial Times* Bader Al-Saif, profesor de la Universidad de Kuwait. «Hay que entenderse con todos los vecinos», concluye. *The Economist* recuerda, sin embargo, que «la neutralidad no significa inmunidad».

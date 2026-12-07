@@ -7,7 +7,7 @@
 | | Original | Corregida |
 |---|---|---|
 | Cuerpo | 933 (sobran 33) | 897 |
-| Citas | 149 palabras · 16,0% | 142 palabras · 15,8% |
+| Citas | 149 palabras · 16,0% | 143 palabras · 15,9% |
 | Frases de más de 30 palabras | 2 | 0 |
 
 ## Estilo y estructura
@@ -30,7 +30,7 @@
 - §7: «Los drones iraníes sobre sus puertos» pasa a «Aquellos ataques, que Teherán negó,»; «avisa» pasa a «avisó».
 - §8: «El columnista» pasa a «El escritor».
 - §9: «que excluya a Irán» pasa a «que excluya a Irán y a Irak».
-- §10: sale «en el Foro de Doha» (el Ministerio omaní sitúa la reunión en Teherán); «Malacca» pasa a «Malaca».
+- §10: sale la reunión con Araghchi del fin de semana (las fuentes no coinciden en el lugar); «Malacca» pasa a «Malaca».
 - §13: «el profesor kuwaití» pasa a «profesor de la Universidad de Kuwait».
 
 ## Recortes
@@ -48,6 +48,7 @@ La frase de Reuters sobre Musandam (−20), «y los sectores no petroleros se ha
 - ***Gulf News*** y «la más dañina de las prioridades» (§9): sin verificar; *Times of Oman* sí recoge el discurso.
 - **Corredor «provisional», Malaca y Al Jazeera** (§10): sin fuente pegada.
 - ***Al-Monitor*** (§11) y ***Kuwait Times*** (§12): piezas no vistas.
+- **Kuwait** (§12): la frase nueva («repetidos y criminales») sale de un resumen de *Kuwait Times*; cotejar.
 - **Subtítulo**: «cierre del estrecho» no es exacto.
 
 ## Titular (propuesta; no se toca)

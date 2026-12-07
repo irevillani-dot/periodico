@@ -58,7 +58,7 @@
   ],
   [
    "p",
-   "⟦22⟧⟦21⟧⟦20⟧Para Ormuz, Omán negocia con Teherán un corredor provisional y propone que los barcos paguen una contribución {-voluntaria por la navegación, según el modelo del estrecho de Malacca.-}{+voluntaria, como en el estrecho de Malaca.+} Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera. Albusaidi se reunió este fin de semana {-en el Foro de Doha -}con su homólogo iraní, Abbas Araghchi. Ambos hablaron «con franqueza», escribió {-Albusaidi-}{+el ministro omaní+} en X.⟦/20⟧⟦/21⟧⟦/22⟧"
+   "⟦22⟧⟦21⟧⟦20⟧Para Ormuz, Omán negocia con Teherán un corredor provisional y propone que los barcos paguen una contribución {-voluntaria por la navegación, según el modelo del estrecho de Malacca.-}{+voluntaria, como en el estrecho de Malaca.+} Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera.{- Albusaidi se reunió este fin de semana en el Foro de Doha con su homólogo iraní, Abbas Araghchi. Ambos hablaron «con franqueza», escribió Albusaidi en X.-}⟦/20⟧⟦/21⟧⟦/22⟧"
   ],
   [
    "p",
@@ -66,11 +66,11 @@
   ],
   [
    "p",
-   "⟦24⟧El recelo {-alcanza-}{+se extiende+} a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido «ataques aéreos iraníes traicioneros», Araghchi visitaba Omán, destacó {/Kuwait/} {-Times.-}{+*Times*.+}⟦/24⟧"
+   "⟦25⟧⟦24⟧El recelo {-alcanza-}{+se extiende+} a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido «ataques aéreos iraníes traicioneros», {-Araghchi-}{+el ministro de Exteriores iraní, Abbas Araghchi,+} visitaba Omán, destacó {/Kuwait/} {-Times.-}{+*Times*. Kuwait denunció unos ataques «repetidos y criminales» que, advirtió, socavan los esfuerzos diplomáticos, recoge el mismo diario.+}⟦/24⟧⟦/25⟧"
   ],
   [
    "p",
-   "⟦25⟧Aun así, en el Golfo hay quien da la razón a Omán. «Nada puede reemplazar a Ormuz; es una cuestión de geografía», dice al {/Financial Times/} {-el profesor kuwaití Bader Al-Saif.-}{+Bader Al-Saif, profesor de la Universidad de Kuwait.+} «Hay que entenderse con todos los {-vecinos».-}{+vecinos», concluye.+} {/The Economist/} recuerda, sin embargo, que «la neutralidad no significa inmunidad».⟦/25⟧"
+   "⟦26⟧Aun así, en el Golfo hay quien da la razón a Omán. «Nada puede reemplazar a Ormuz; es una cuestión de geografía», dice al {/Financial Times/} {-el profesor kuwaití Bader Al-Saif.-}{+Bader Al-Saif, profesor de la Universidad de Kuwait.+} «Hay que entenderse con todos los {-vecinos».-}{+vecinos», concluye.+} {/The Economist/} recuerda, sin embargo, que «la neutralidad no significa inmunidad».⟦/26⟧"
   ]
  ],
  "comments": {
@@ -94,10 +94,11 @@
   "18": "Discordancia: Albusaidi habla de los dos países («Any Gulf security architecture that doesn't include them is inherently unstable»): se añade «y a Irak». «El también emiratí» pasa a «el diario emiratí»: *The National* queda cinco párrafos atrás.",
   "19": "Sin verificar: que lo recoja Gulf News (sí lo publican el Ministerio de Exteriores omaní y el diario Times of Oman, que serviría de fuente local) y la cita «la más dañina de las prioridades…», que en tu borrador venía de Middle East Eye.",
   "20": "«según el modelo del estrecho de Malacca» pasa a «como en el estrecho de Malaca»: «según» no vale para un hecho y la grafía española es Malaca.",
-  "21": "Discordancia: sale «en el Foro de Doha». El Ministerio de Exteriores omaní sitúa la reunión en Teherán el viernes 4; Shafaqna e IRNA, en Doha el 5. Sale también el segundo «Albusaidi» seguido.",
+  "21": "Recorte propuesto (−26 palabras): la reunión con Araghchi del fin de semana. Las fuentes no coinciden en el lugar (Teherán el viernes 4, según el Ministerio omaní; Doha el 5, según Shafaqna e IRNA) y hace sitio a la postura de Kuwait.",
   "22": "Sin verificar: «negocia» y «provisional» (Asharq Al-Awsat solo dice que Omán anunció un corredor paralelo), el modelo de Malaca y la pieza de Al Jazeera (el peaje iraní lo confirma The Economist).",
   "23": "La cita de Trump es de agosto y la recoge The Economist, no Al-Monitor, cuya pieza no he podido ver.",
   "24": "«alcanza a» pasa a «se extiende a»: son Baréin y Kuwait los que recelan. Falta por verificar la cita y la pieza de Kuwait Times.",
-  "25": "La segunda cita no tenía verbo de atribución: se añade «concluye». «El profesor kuwaití» pasa a «profesor de la Universidad de Kuwait»: el Financial Times no da su nacionalidad."
+  "25": "Frase nueva sobre Kuwait, de un resumen de Kuwait Times (noviembre): el Ministerio de Exteriores denunció «the repeated, criminal Iranian attacks» y dijo que socavan los esfuerzos diplomáticos. Baréin habló de un «enfoque hostil sistemático». Cotéjalo. Araghchi se presenta aquí con cargo porque ya no sale antes.",
+  "26": "La segunda cita no tenía verbo de atribución: se añade «concluye». «El profesor kuwaití» pasa a «profesor de la Universidad de Kuwait»: el Financial Times no da su nacionalidad."
  }
 }
