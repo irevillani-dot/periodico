@@ -6,8 +6,8 @@
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 899 |
-| Citas | 60 palabras · 6,5% | 144 palabras · 16,0% |
+| Cuerpo | 922 (sobran 22) | 892 |
+| Citas | 60 palabras · 6,5% | 137 palabras · 15,4% |
 | Frases de más de 30 palabras | 13 | 0 |
 
 No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos ni frases que empiecen por el verbo.
@@ -35,7 +35,7 @@ Sakellariou y Gargash (menos nombres; para Gargash no hay medio local), Aramco, 
 - **F-16**: el rescate es de *The New York Times*. Ese texto solo recoge el fuego amigo como versión iraní del sábado; la admisión del Mando Central el domingo sale de resúmenes de CBS, NBC y *The Hill*.
 - **Albusaidi en Cambridge y *Gulf News***: citas tomadas de resúmenes; cotejar con el texto del Ministerio de Exteriores omaní.
 - **Albusaidi en Doha**: el mensaje de X lo recogen Shafaqna y *Tehran Times*.
-- **NPR y Arab Center**: citas tomadas de resúmenes.
+- **Arab Center**: cita tomada de un resumen.
 - **Al Jazeera** (peaje iraní) y ***Kuwait Times***: sin verificar. *The Economist* confirma lo primero.
 - **«Gran Teherán»** y la cita de Allianz Trade: literales de la traducción de *Expansión* del *Financial Times*.
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.

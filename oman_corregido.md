@@ -18,7 +18,7 @@ La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas
 
 Omán comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben la carga que no puede entrar en el Golfo. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. El turismo, sin embargo, cae y los sectores no petroleros se han frenado. «No veo ganadores», matiza.
 
-La geografía no es lo único que distingue al sultanato. Omán miró durante siglos al Índico y a África oriental, además del Golfo. La mayoría de los omaníes practica el ibadismo, una rama del islam «que no es ni chií ni suní», recuerda la radio pública estadounidense NPR. Su población es por eso «menos susceptible» a los llamamientos sectarios, apunta Gregory Aftandilian, del Arab Center de Washington.
+La geografía no es lo único que distingue al sultanato. Omán miró durante siglos al Índico y a África oriental, además del Golfo. La mayoría de los omaníes practica el ibadismo, una rama del islam que no es ni chií ni suní. Su población es por eso «menos susceptible» a los llamamientos sectarios, apunta Gregory Aftandilian, del Arab Center de Washington.
 
 La guerra, aun así, ha alcanzado a Omán. Los drones iraníes sobre sus puertos pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», sostiene Aftandilian. El principal frente contra los petroleros se ha trasladado a las aguas de la península omaní de Musandam, informa Reuters. El centro marítimo que lidera la Marina estadounidense avisa de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
 
