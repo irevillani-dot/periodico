@@ -12,11 +12,11 @@ Catar, como Kuwait y Baréin, está en el interior del Golfo y todo lo que expor
 
 Arabia Saudí y Emiratos Árabes Unidos están bloqueados solo a medias, porque ambos pueden sacar parte de su crudo por otro mar. Los petroleros de ambos han vuelto, además, a cruzar Ormuz. La travesía es «algo parecido a una guerra, pero no exactamente una guerra, con ataques a barcos prácticamente a diario», describe a Bloomberg Georgios Sakellariou, analista naviero de Signal Ocean.
 
-La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad y de impuestos bajos. Esa promesa se resintió cuando un proyectil iraní impactó en su distrito financiero. Ahora se bromea con que Emiratos forma parte del «Gran Teherán», cuenta al *Financial Times* un banquero londinense. El Gobierno emiratí admite el daño. «El Golfo se ha visto afectado por este ataque a su modelo de desarrollo», reconocía en noviembre Anwar Gargash, asesor diplomático del presidente emiratí.
+La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad y de impuestos bajos. Esa promesa se resintió cuando un proyectil iraní impactó en su distrito financiero. Ahora se bromea con que Emiratos forma parte del «Gran Teherán», cuenta al *Financial Times* un banquero londinense. El Gobierno emiratí admite el daño. «El Golfo se ha visto afectado por este ataque a su modelo de desarrollo», reconocía Anwar Gargash, asesor diplomático del presidente emiratí.
 
 ## Omán, la salida que tampoco está a salvo
 
-Los gobiernos del Golfo quieren depender menos del estrecho y algunos responsables hablan ya de una estrategia de «cero Ormuz», recoge el *Financial Times*. Buena parte de esa estrategia pasa por Omán.
+Emiratos Árabes Unidos quiere dejar de depender del estrecho y ha bautizado su plan como «cero Ormuz». El país ampliará sus puertos de la costa este, fuera del estrecho, y los unirá por tren y oleoducto con sus yacimientos. «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó en junio su ministro de Comercio Exterior, Thani Al Zeyoudi, al diario emiratí *The National*. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
 
 El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben ahora la carga que no puede entrar en el Golfo. La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. El crecimiento de los sectores no petroleros, sin embargo, se ha frenado y el turismo cae. «No veo ganadores», matiza Al Said.
 
@@ -31,8 +31,6 @@ Omán sostiene que Irán no es una amenaza existencial para el Golfo y que debe 
 Para Ormuz, el Gobierno omaní propone que los barcos paguen una contribución voluntaria por la navegación y el salvamento. Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera.
 
 Washington considera a Omán demasiado próximo a Teherán y lo apartó de la mediación, relata el digital *Al-Monitor*. El presidente estadounidense, Donald Trump, llegó a amenazarlo. «Si Omán se interpone, los vamos a reventar a bombazos», advirtió.
-
-En Arabia Saudí, una tribuna del diario *Asharq Al-Awsat* consideró probable que el corredor paralelo anunciado por Omán no perdure «mientras no haya una fuerza militar disuasoria que lo respalde».
 
 El recelo alcanza también a Baréin y Kuwait. A mediados de noviembre, mientras Baréin anunciaba haber repelido nuevos «ataques aéreos iraníes traicioneros», el ministro de Exteriores iraní, Abbas Araghchi, visitaba Omán, destacó el diario *Kuwait Times*.
 
