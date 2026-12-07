@@ -6,8 +6,8 @@
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 895 |
-| Citas | 60 palabras · 6,5% | 137 palabras · 15,3% |
+| Cuerpo | 922 (sobran 22) | 899 |
+| Citas | 60 palabras · 6,5% | 142 palabras · 15,8% |
 | Frases de más de 30 palabras | 13 | 0 |
 
 No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos ni frases que empiecen por el verbo.
