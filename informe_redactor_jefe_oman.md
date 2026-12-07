@@ -6,8 +6,8 @@
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 893 |
-| Citas | 60 palabras · 6,5% | 137 palabras · 15,3% |
+| Cuerpo | 922 (sobran 22) | 897 |
+| Citas | 60 palabras · 6,5% | 135 palabras · 15,1% |
 | Frases de más de 30 palabras | 13 | 0 |
 
 No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos ni frases que empiecen por el verbo.
@@ -37,7 +37,8 @@ Sakellariou y Gargash (menos nombres; para Gargash no hay medio local), Aramco, 
 - **Albusaidi en Doha**: el mensaje de X lo recogen Shafaqna y *Tehran Times*.
 - **Arab Center**: cita tomada de un resumen.
 - **Al Jazeera** (peaje iraní) y ***Kuwait Times***: sin verificar. *The Economist* confirma lo primero.
-- **«Gran Teherán»** y la cita de Allianz Trade: literales de la traducción de *Expansión* del *Financial Times*.
+- **Ataques de marzo** (Duqm, Salalah, Sohar): de resúmenes de Argus Media y *Muscat Daily*; cotejar.
+- **Cita de Allianz Trade**: literal de la traducción de *Expansión* del *Financial Times*.
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.
 - **Titular**: «Cero Ormuz» es ahora un plan emiratí del bloque de contexto. Alternativa: «La guerra encierra al Golfo. Omán tiene la salida».
 - **Subtítulo**: «cierre del estrecho» no es exacto.
