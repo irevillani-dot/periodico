@@ -42,7 +42,7 @@ La frase de Reuters sobre Musandam (−20), «y los sectores no petroleros se ha
 - **Fuego amigo** (§1): solo resúmenes de CBS y *The Hill*.
 - **Al Zeyoudi** (§4): la frase es una reconstrucción de fragmentos de *The National*.
 - **«cero Ormuz»** (§4): el *Financial Times* no lo atribuye a Emiratos.
-- **Tren Sohar-Abu Dabi** (§4): que estaba proyectado antes de la guerra no sale de las fuentes pegadas; confirmar.
+- **«El plan pasa por Omán»** (§4): inferencia; el tren Sohar-Abu Dabi es un proyecto aparte.
 - **«menos susceptible»** (§6): no consta que sea de Aftandilian.
 - **Ataques de marzo** (§7): resúmenes de Argus Media y *Muscat Daily*.
 - ***Gulf News*** y «la más dañina de las prioridades» (§9): sin verificar; *Times of Oman* sí recoge el discurso.
