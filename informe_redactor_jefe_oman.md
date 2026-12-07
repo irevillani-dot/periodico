@@ -6,8 +6,8 @@
 
 | | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 898 |
-| Citas | 60 palabras · 6,5% | 158 palabras · 17,6% |
+| Cuerpo | 922 (sobran 22) | 899 |
+| Citas | 60 palabras · 6,5% | 160 palabras · 17,8% |
 | Frases de más de 30 palabras | 13 | 2 (31 palabras, las dos con cita) |
 
 En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
@@ -45,7 +45,8 @@ Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozo
 - **Al Jazeera**: la pieza no aparece; *The Economist* dice lo mismo.
 - ***Kuwait Times***: la cita, sin verificar. El titular de *Al-Seyassah* se ha recortado.
 - ***Asharq Al-Awsat***: la tribuna se ha recortado. Es anterior a julio, no tiene autor ni fecha y da por conocido un «corredor paralelo» omaní sin presentar.
-- **«Cero Ormuz»**: es el plan de Emiratos. La cita de Al Zeyoudi sale del resumen de la búsqueda: hay que confirmar el medio (*The National*, 17 de junio, o Bloomberg), la fecha y el cargo.
+- **«Cero Ormuz»**: es el plan de Emiratos. La cita de Al Zeyoudi va atribuida a Bloomberg y sin fecha, por indicación de la autora; falta confirmar el cargo.
+- **Albusaidi en Doha**: la reunión con Araghchi en el Foro de Doha (5 y 6 de diciembre) y el mensaje en X («spoke frankly about a number of issues, foremost the regional situation») salen de resúmenes de Shafaqna y *Tehran Times*. Conviene ver el mensaje original.
 - **«Gran Teherán»** y las demás citas del *Financial Times* salen de la traducción de *Expansión*: conviene cotejarlas con el original inglés.
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.
 - **Subtítulo**: «cierre del estrecho» no es exacto. Bloomberg cuenta que en noviembre las exportaciones se acercaron al nivel de preguerra.

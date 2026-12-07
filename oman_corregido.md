@@ -4,7 +4,7 @@
 
 Un caza F-16 estadounidense cayó el viernes sobre el estrecho de Ormuz. Irán no lo derribó. El Mando Central de Estados Unidos admitió el domingo que fue fuego amigo. Aviones como ese dan cobertura parcial a los barcos que intentan esquivar a los iraníes por aguas de Omán. Algunos son alcanzados igualmente y al sultanato «le toca a menudo limpiar los destrozos», describe el semanario británico *The Economist*.
 
-Irán restringió el paso hace nueve meses, en respuesta a los bombardeos de Estados Unidos e Israel. Desde entonces, la suerte de cada monarquía del Golfo depende de la costa por la que puede sacar su petróleo y su gas. El Fondo Monetario Internacional (FMI) prevé que la economía de Catar caiga este año un 14,5%. La de Omán crecerá un 4,5%, lo que lleva al mismo semanario a considerarlo el «ganador improbable» de la guerra. Sus vecinos, sin embargo, recelan de su diálogo con Teherán.
+Irán restringió el paso hace nueve meses, en respuesta a los bombardeos de Estados Unidos e Israel. Desde entonces, la suerte de cada monarquía del Golfo depende de la costa por la que puede sacar su petróleo y su gas. El Fondo Monetario Internacional prevé que la economía de Catar caiga este año un 14,5%. La de Omán crecerá un 4,5%, lo que lleva al mismo semanario a considerarlo el «ganador improbable» de la guerra. Sus vecinos, sin embargo, recelan de su diálogo con Teherán.
 
 ## Catar y Dubái, los más golpeados
 
@@ -16,9 +16,9 @@ La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas
 
 ## Omán, la salida que tampoco está a salvo
 
-Emiratos Árabes Unidos quiere dejar de depender del estrecho y ha bautizado su plan como «cero Ormuz». El país ampliará sus puertos de la costa este, fuera del estrecho, y los unirá por tren y oleoducto con sus yacimientos. «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó en junio su ministro de Comercio Exterior, Thani Al Zeyoudi, al diario emiratí *The National*. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
+Emiratos Árabes Unidos quiere dejar de depender del estrecho y ha bautizado su plan como «cero Ormuz». El país ampliará sus puertos de la costa este, fuera del estrecho, y los unirá por tren y oleoducto con sus yacimientos. «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó a Bloomberg su ministro de Comercio Exterior, Thani Al Zeyoudi. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
 
-El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben ahora la carga que no puede entrar en el Golfo. La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. El crecimiento de los sectores no petroleros, sin embargo, se ha frenado y el turismo cae. «No veo ganadores», matiza Al Said.
+El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben ahora la carga que no puede entrar en el Golfo. La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. Los sectores no petroleros, sin embargo, se han frenado y el turismo cae. «No veo ganadores», matiza Al Said.
 
 Omán lleva décadas sin elegir bando. Esa posición le permitió mediar entre Washington y Teherán hasta horas antes de los bombardeos, pero no lo ha librado de los ataques. Los drones iraníes sobre sus puertos pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», según Gregory Aftandilian, del Arab Center de Washington.
 
@@ -26,13 +26,13 @@ El principal frente de la guerra por el petróleo se ha trasladado, asimismo, a 
 
 ## El diálogo con Irán que incomoda a los vecinos
 
-Omán sostiene que Irán no es una amenaza existencial para el Golfo y que debe ser integrado, no aislado. Su ministro de Exteriores, Badr Albusaidi, pidió en octubre un pacto de no agresión entre las seis monarquías del Golfo, Irak e Irán. La idea de un Irán enemigo es, dijo, «la más dañina de las prioridades impuestas a la región desde fuera», recoge el digital *Middle East Eye*.
+Omán sostiene que Irán debe ser integrado, no aislado. Su ministro de Exteriores, Badr Albusaidi, pidió en octubre un pacto de no agresión entre las monarquías del Golfo, Irak e Irán. La idea de un Irán enemigo es, dijo, «la más dañina de las prioridades impuestas a la región desde fuera», recoge el digital *Middle East Eye*. Albusaidi se reunió este fin de semana en el Foro de Doha con su homólogo iraní, Abbas Araghchi. Ambos hablaron «con franqueza» de la situación regional, escribió el ministro omaní en X.
 
 Para Ormuz, el Gobierno omaní propone que los barcos paguen una contribución voluntaria por la navegación y el salvamento. Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera.
 
 Washington considera a Omán demasiado próximo a Teherán y lo apartó de la mediación, relata el digital *Al-Monitor*. El presidente estadounidense, Donald Trump, llegó a amenazarlo. «Si Omán se interpone, los vamos a reventar a bombazos», advirtió.
 
-El recelo alcanza también a Baréin y Kuwait. A mediados de noviembre, mientras Baréin anunciaba haber repelido nuevos «ataques aéreos iraníes traicioneros», el ministro de Exteriores iraní, Abbas Araghchi, visitaba Omán, destacó el diario *Kuwait Times*.
+El recelo alcanza también a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido nuevos «ataques aéreos iraníes traicioneros», Araghchi visitaba Omán, destacó *Kuwait Times*.
 
 El columnista omaní Yahya al Aufi planteaba en el diario estatal *Oman Observer* si una política exterior «basada en la neutralidad, la ética y los principios humanitarios» puede seguir siendo eficaz. Su respuesta es que una región «asolada por las guerras y la inestabilidad» sigue necesitando una diplomacia de «neutralidad positiva».
 
