@@ -4,21 +4,23 @@
 
 ## Medidas
 
-| | Original | Corregida |
+| | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 873 |
-| Citas | 60 palabras · 6,5% | 136 palabras · 15,6% |
-| Frases de más de 30 palabras | 13 | 0 |
+| Cuerpo | 922 (sobran 22) | 895 |
+| Citas | 60 palabras · 6,5% | 168 palabras · 18,7% |
+| Frases de más de 30 palabras | 13 | 2 (31 palabras, las dos con cita) |
 
-En la corregida no hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos ni frases que empiecen por el verbo.
+En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
 
 ## Estructura
 
 Omán entraba en §5, desaparecía tres párrafos (Dubái) y volvía en §9. La tesis del titular no llegaba hasta el final de §8. La corregida la da en §2, atribuida a *The Economist*, y ordena la pieza en tres bloques:
 
 1. **Catar y Dubái, los más golpeados**: Catar, Arabia Saudí y Emiratos, Dubái.
-2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos, la neutralidad y el frente de Musandam.
-3. **El diálogo con Irán que incomoda a los vecinos**: Albusaidi, la propuesta para Ormuz, Washington, Arabia Saudí, Baréin y Kuwait, y el cierre con Al-Saif.
+2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos y la neutralidad.
+3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Arabia Saudí, Baréin y Kuwait, la prensa omaní, Al-Saif y el cierre.
+
+**Entrada y cierre (segunda versión).** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho y cierra con los barcos que cruzan aguas omaníes «bajo la cobertura parcial de aviones estadounidenses», mientras a Omán «le toca a menudo limpiar los destrozos». La frase puente de §2 enlaza la entrada con la tesis sin explicar la metáfora.
 
 Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, salvo el punto final del subtítulo; las alternativas van en comentario.
 
@@ -33,15 +35,15 @@ Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, sal
 
 ## Citas añadidas (todas de las fuentes que pasó la autora)
 
-Sakellariou completa (Bloomberg), «ganador improbable», Al Said dos veces y «la neutralidad no significa inmunidad» (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Trump (*The Economist*) y la segunda frase de la tribuna de *Asharq Al-Awsat*.
+Sakellariou completa (Bloomberg), «ganador improbable», Al Said dos veces, Trump y el cierre (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Aftandilian (Arab Center de Washington), Yahya al Aufi (*Oman Observer*, prensa omaní) y la tribuna de *Asharq Al-Awsat*.
 
 ## Pendientes de la autora (no se tocan)
 
-- **hormuz.now**: los dos barcos del fin de semana, sin verificar.
-- **Fuyaira**: no está en las fuentes pasadas.
+- **F-16**: solo he leído resúmenes de CBS, NBC, *The Hill* y *Air & Space Forces Magazine*. Conviene abrir uno. «Selección incorrecta de objetivo» traduce «incorrect targeting».
+- **Aftandilian**: cotejar el literal y el cargo.
 - **Aramco y Duqm**: la pieza de *The National* no aparece; el dato está en *The Economist*. Se ha quitado la atribución.
 - **Al Jazeera**: la pieza no aparece; *The Economist* dice lo mismo.
-- ***Kuwait Times* y *Al-Seyassah***: las dos citas, sin verificar.
+- ***Kuwait Times***: la cita, sin verificar. El titular de *Al-Seyassah* se ha recortado.
 - ***Asharq Al-Awsat***: faltan autor y fecha. La tribuna es anterior a julio. El «corredor paralelo» omaní aparece sin presentar.
 - **«Gran Teherán»** y las demás citas del *Financial Times* salen de la traducción de *Expansión*: conviene cotejarlas con el original inglés.
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.
@@ -50,7 +52,6 @@ Sakellariou completa (Bloomberg), «ganador improbable», Al Said dos veces y «
 
 ## Recortes aún posibles (para bajar hacia 800)
 
-- §4: «Riad bombea crudo por oleoducto hasta el mar Rojo y Emiratos lo saca por Fuyaira, en el golfo de Omán.» (−20 palabras)
-- §8: «El país deja que las fuerzas estadounidenses usen sus puertos y mantiene relaciones cordiales con Irán.» (−16 palabras)
-- §2: «y la de Arabia Saudí un 3,3%» (−7 palabras)
-- §11: «, como en el estrecho de Malaca» (−6 palabras)
+- §11: el párrafo de la contribución voluntaria y el peaje iraní (−34 palabras), si no se confirma la pieza de Al Jazeera.
+- §12: la tribuna de *Asharq Al-Awsat* (−30 palabras), anterior a julio y con el «corredor paralelo» sin presentar.
+- §7: «La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm.» (−14 palabras)
