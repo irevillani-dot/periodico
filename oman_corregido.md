@@ -18,9 +18,9 @@ La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas
 
 Emiratos Árabes Unidos quiere dejar de depender del estrecho y ha bautizado su plan como «cero Ormuz». El país ampliará sus puertos de la costa este, fuera del estrecho, y los unirá por tren y oleoducto con sus yacimientos. «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó a Bloomberg su ministro de Comercio Exterior, Thani Al Zeyoudi. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
 
-El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben ahora la carga que no puede entrar en el Golfo. La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. Los sectores no petroleros, sin embargo, se han frenado y el turismo cae. «No veo ganadores», matiza Al Said.
+El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrecho y reciben ahora la carga que no puede entrar en el Golfo. «Hay buena suerte, pero también buena preparación», explica a *The Economist* el consultor omaní Adham Al Said. Los sectores no petroleros, sin embargo, se han frenado y el turismo cae. «No veo ganadores», matiza Al Said.
 
-Omán lleva décadas sin elegir bando. Esa posición le permitió mediar entre Washington y Teherán hasta horas antes de los bombardeos, pero no lo ha librado de los ataques. Los drones iraníes sobre sus puertos pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», según Gregory Aftandilian, del Arab Center de Washington.
+Omán lleva décadas sin elegir bando. Su historia es distinta de la de sus vecinos, porque el sultanato miró durante siglos al Índico y a África oriental más que al Golfo. La mayoría de los omaníes practica además el ibadismo, una rama del islam «que no es ni chií ni suní», recuerda la radio pública estadounidense NPR. Su población es por eso «menos susceptible» a los llamamientos sectarios, apunta Gregory Aftandilian, del Arab Center de Washington. Esa posición le permitió mediar entre Washington y Teherán, pero no lo ha librado de los ataques. Los drones iraníes sobre sus puertos pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», añade.
 
 El principal frente de la guerra por el petróleo se ha trasladado, asimismo, a las aguas de Musandam, la península omaní que se adentra en el estrecho, informa Reuters. El centro marítimo que lidera la Marina estadounidense avisa de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
 
@@ -28,12 +28,10 @@ El principal frente de la guerra por el petróleo se ha trasladado, asimismo, a 
 
 Omán sostiene que Irán debe ser integrado, no aislado. Su ministro de Exteriores, Badr Albusaidi, pidió en octubre un pacto de no agresión entre las monarquías del Golfo, Irak e Irán. La idea de un Irán enemigo es, dijo, «la más dañina de las prioridades impuestas a la región desde fuera», recoge el digital *Middle East Eye*. Albusaidi se reunió este fin de semana en el Foro de Doha con su homólogo iraní, Abbas Araghchi. Ambos hablaron «con franqueza» de la situación regional, escribió el ministro omaní en X.
 
-Para Ormuz, el Gobierno omaní propone que los barcos paguen una contribución voluntaria por la navegación y el salvamento. Irán exige, en cambio, controlar el paso y cobrar por él, informa la cadena catarí Al Jazeera.
-
 Washington considera a Omán demasiado próximo a Teherán y lo apartó de la mediación, relata el digital *Al-Monitor*. El presidente estadounidense, Donald Trump, llegó a amenazarlo. «Si Omán se interpone, los vamos a reventar a bombazos», advirtió.
 
 El recelo alcanza también a Baréin y Kuwait. En noviembre, mientras Baréin anunciaba haber repelido nuevos «ataques aéreos iraníes traicioneros», Araghchi visitaba Omán, destacó *Kuwait Times*.
 
 El columnista omaní Yahya al Aufi planteaba en el diario estatal *Oman Observer* si una política exterior «basada en la neutralidad, la ética y los principios humanitarios» puede seguir siendo eficaz. Su respuesta es que una región «asolada por las guerras y la inestabilidad» sigue necesitando una diplomacia de «neutralidad positiva».
 
-Fuera del sultanato también hay quien llega a esa conclusión. «Nada puede reemplazar a Ormuz; es una cuestión de geografía», dice al *Financial Times* Bader Al-Saif, profesor de la Universidad de Kuwait. «Hay que entenderse con todos los vecinos», concluye.
+«Nada puede reemplazar a Ormuz; es una cuestión de geografía», coincide en el *Financial Times* Bader Al-Saif, profesor de la Universidad de Kuwait. «Hay que entenderse con todos los vecinos», concluye.

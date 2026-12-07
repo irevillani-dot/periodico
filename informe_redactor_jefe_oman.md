@@ -6,9 +6,9 @@
 
 | | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 900 |
-| Citas | 60 palabras · 6,5% | 160 palabras · 17,8% |
-| Frases de más de 30 palabras | 13 | 2 (31 palabras, las dos con cita) |
+| Cuerpo | 922 (sobran 22) | 898 |
+| Citas | 60 palabras · 6,5% | 169 palabras · 18,8% |
+| Frases de más de 30 palabras | 13 | 1 (31 palabras, con cita) |
 
 En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
 
@@ -18,7 +18,7 @@ Omán entraba en §5, desaparecía tres párrafos (Dubái) y volvía en §9. La 
 
 1. **Catar y Dubái, los más golpeados**: Catar, Arabia Saudí y Emiratos, Dubái.
 2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos, la neutralidad y el frente de Musandam.
-3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
+3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, Washington, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
 
 **Entrada y cierre.** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho, contado en tres frases, y lo enlaza con la cita de *The Economist*: a Omán «le toca a menudo limpiar los destrozos». Cierra con Al-Saif («Hay que entenderse con todos los vecinos»).
 
@@ -51,8 +51,4 @@ Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozo
 - **Trump**: la traducción de «bomb the shit out of them» queda a criterio de la autora y de Mario.
 - **Subtítulo**: «cierre del estrecho» no es exacto. Bloomberg cuenta que en noviembre las exportaciones se acercaron al nivel de preguerra.
 - ***Financial Times*** y *The Economist* salen tres veces cada uno. Si hay otra fuente para el 42% de Catar, conviene cambiarla.
-
-## Recortes aún posibles (para bajar hacia 800)
-
-- §11: el párrafo de la contribución voluntaria y el peaje iraní (−34 palabras), si no se confirma la pieza de Al Jazeera.
-- §7: «La petrolera saudí Aramco estudia, además, un oleoducto hasta la terminal omaní de Duqm.» (−14 palabras)
+- **Contexto histórico y religioso**: las citas de NPR («ni chií ni suní») y del Arab Center («menos susceptible») salen de resúmenes de búsqueda y hay que cotejarlas. Para hacerles sitio salen la propuesta omaní para Ormuz, el oleoducto de Aramco y «hasta horas antes de los bombardeos».
