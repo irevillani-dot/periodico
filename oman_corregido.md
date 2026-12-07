@@ -4,7 +4,7 @@
 
 El piloto del F-16 estadounidense que cayó el viernes al estrecho de Ormuz pasó menos de una hora en el agua, frente a la costa de Omán. Una lancha no tripulada lo rescató, cuenta *The New York Times*. A su avión no lo había derribado Irán, sino el fuego amigo, admitió el domingo el Mando Central de Estados Unidos.
 
-Los mercantes que esquivan a Irán por aguas omaníes también son alcanzados y al sultanato «le toca a menudo limpiar los destrozos», describe el semanario británico *The Economist*. La revista lo considera, sin embargo, el «ganador improbable» de la guerra, porque su economía es la que más crece en el Golfo. Sus vecinos recelan de su diálogo con Teherán.
+En esas mismas aguas, Irán ataca a los barcos comerciales que intentan salir del Golfo y al sultanato «le toca a menudo limpiar los destrozos», describe el semanario británico *The Economist*. La revista lo considera, sin embargo, el «ganador improbable» de la guerra, porque su economía es la que más crece en el Golfo. Sus vecinos recelan de su diálogo con Teherán.
 
 La guerra empezó en febrero con los bombardeos de Estados Unidos e Israel sobre Irán, que respondió atacando a sus vecinos árabes y restringiendo el paso por Ormuz. Desde entonces, la suerte de cada monarquía depende de la costa por la que puede sacar su petróleo y su gas. El Fondo Monetario Internacional prevé que la economía de Catar caiga un 14,5%. La de Omán crecerá un 4,5%.
 
@@ -12,7 +12,7 @@ La guerra empezó en febrero con los bombardeos de Estados Unidos e Israel sobre
 
 La guerra ha dejado «una cicatriz permanente y ha redibujado el mapa económico del Golfo», concluye un informe de la aseguradora Allianz Trade que cita el diario británico *Financial Times*. El más expuesto es Catar, que tiene que sacar por Ormuz todo lo que exporta por mar. Como no puede vender su gas natural licuado, los ingresos del Estado se desplomaron un 42% en el primer semestre. Arabia Saudí y Emiratos Árabes Unidos están bloqueados solo a medias, porque ambos pueden sacar parte de su crudo por otro mar.
 
-La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad, que se resintió cuando un proyectil iraní impactó en su distrito financiero. Ahora se bromea con que Emiratos forma parte del «Gran Teherán», cuenta al mismo diario un banquero. Emiratos ha respondido con un plan para dejar de depender del estrecho, que ha bautizado como «cero Ormuz». «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó a Bloomberg su ministro de Comercio Exterior, Thani Al Zeyoudi. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
+La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad, que se resintió cuando un proyectil iraní impactó en su distrito financiero. Ahora se bromea con que Emiratos forma parte del «Gran Teherán», cuenta al mismo diario un banquero. Emiratos ha respondido con un plan para dejar de depender del estrecho, bautizado «cero Ormuz». «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», explicó a Bloomberg su ministro de Comercio Exterior, Thani Al Zeyoudi. El plan pasa también por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
 
 ## Omán, la excepción del Golfo
 
