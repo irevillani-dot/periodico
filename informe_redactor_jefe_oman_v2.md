@@ -48,7 +48,6 @@ La frase de Reuters sobre Musandam (−20), «y los sectores no petroleros se ha
 - ***Gulf News*** y «la más dañina de las prioridades» (§9): sin verificar; *Times of Oman* sí recoge el discurso.
 - **Corredor «provisional», Malaca y Al Jazeera** (§10): sin fuente pegada.
 - ***Al-Monitor*** (§11) y ***Kuwait Times*** (§12): piezas no vistas.
-- **Subtítulo**: «cierre del estrecho» no es exacto.
 
 ## Titular (propuesta; no se toca)
 

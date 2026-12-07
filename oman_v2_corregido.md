@@ -1,6 +1,6 @@
 # «Cero Ormuz»: la guerra divide al Golfo
 
-**El cierre del estrecho ha separado a las monarquías del Golfo según la costa por la que pueden sacar su energía. Omán, con sus puertos en el mar Arábigo, crece mientras defiende ante sus vecinos el diálogo con Irán**
+**El bloqueo parcial del estrecho ha separado a las monarquías del Golfo según la costa por la que pueden sacar su energía. Omán, con sus puertos en el mar Arábigo, crece mientras defiende ante sus vecinos el diálogo con Irán**
 
 El piloto del F-16 estadounidense que cayó el viernes al estrecho de Ormuz pasó menos de una hora en el agua, frente a la costa de Omán. Una lancha no tripulada lo rescató, cuenta *The New York Times*. A su avión no lo había derribado Irán, sino el fuego amigo, concluyó el domingo una investigación preliminar del Mando Central de Estados Unidos. En esas mismas aguas, Irán ataca a los barcos que intentan salir del Golfo y al sultanato «le toca a menudo limpiar los destrozos», describe el semanario británico *The Economist*. La revista lo considera, sin embargo, el «ganador improbable» de la guerra, porque su economía es la que más crece en el Golfo. Sus vecinos recelan de su diálogo con Teherán.
 
