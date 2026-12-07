@@ -6,8 +6,8 @@
 
 | | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 895 |
-| Citas | 60 palabras · 6,5% | 168 palabras · 18,7% |
+| Cuerpo | 922 (sobran 22) | 879 |
+| Citas | 60 palabras · 6,5% | 157 palabras · 17,9% |
 | Frases de más de 30 palabras | 13 | 2 (31 palabras, las dos con cita) |
 
 En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
@@ -17,10 +17,10 @@ En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frase
 Omán entraba en §5, desaparecía tres párrafos (Dubái) y volvía en §9. La tesis del titular no llegaba hasta el final de §8. La corregida la da en §2, atribuida a *The Economist*, y ordena la pieza en tres bloques:
 
 1. **Catar y Dubái, los más golpeados**: Catar, Arabia Saudí y Emiratos, Dubái.
-2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos y la neutralidad.
-3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Arabia Saudí, Baréin y Kuwait, la prensa omaní, Al-Saif y el cierre.
+2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos, la neutralidad y el frente de Musandam.
+3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, la propuesta para Ormuz, Washington, Arabia Saudí, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
 
-**Entrada y cierre (segunda versión).** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho y cierra con los barcos que cruzan aguas omaníes «bajo la cobertura parcial de aviones estadounidenses», mientras a Omán «le toca a menudo limpiar los destrozos». La frase puente de §2 enlaza la entrada con la tesis sin explicar la metáfora.
+**Entrada y cierre.** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho, contado en tres frases, y lo enlaza con la cita de *The Economist*: a Omán «le toca a menudo limpiar los destrozos». Cierra con Al-Saif («Hay que entenderse con todos los vecinos»).
 
 Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, salvo el punto final del subtítulo; las alternativas van en comentario.
 
@@ -35,11 +35,11 @@ Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, sal
 
 ## Citas añadidas (todas de las fuentes que pasó la autora)
 
-Sakellariou completa (Bloomberg), «ganador improbable», Al Said dos veces, Trump y el cierre (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Aftandilian (Arab Center de Washington), Yahya al Aufi (*Oman Observer*, prensa omaní) y la tribuna de *Asharq Al-Awsat*.
+Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozos», Al Said dos veces y Trump (*The Economist*), Gargash y la segunda frase de Al-Saif (*Financial Times*), el centro marítimo de la Marina estadounidense (Reuters), Aftandilian (Arab Center de Washington), Yahya al Aufi (*Oman Observer*, prensa omaní) y la tribuna de *Asharq Al-Awsat*.
 
 ## Pendientes de la autora (no se tocan)
 
-- **F-16**: solo he leído resúmenes de CBS, NBC, *The Hill* y *Air & Space Forces Magazine*. Conviene abrir uno. «Selección incorrecta de objetivo» traduce «incorrect targeting».
+- **F-16**: solo he leído resúmenes de CBS, NBC, *The Hill* y *Air & Space Forces Magazine*. Conviene abrir uno. Las fuentes no dicen qué misión cumplía el avión: «Aviones como ese» se apoya solo en la frase de *The Economist* sobre la cobertura aérea.
 - **Aftandilian**: cotejar el literal y el cargo.
 - **Aramco y Duqm**: la pieza de *The National* no aparece; el dato está en *The Economist*. Se ha quitado la atribución.
 - **Al Jazeera**: la pieza no aparece; *The Economist* dice lo mismo.

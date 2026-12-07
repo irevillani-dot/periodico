@@ -2,9 +2,9 @@
 
 **El cierre del estrecho ha separado a las monarquías del Golfo según la costa por la que pueden sacar su energía. Omán, con sus puertos en el mar Arábigo, crece mientras defiende ante sus vecinos el diálogo con Irán**
 
-Un caza F-16 estadounidense cayó el viernes sobre el estrecho de Ormuz. Irán no lo derribó. El Mando Central de Estados Unidos admitió el domingo que fue fuego amigo. El Pentágono ha anunciado que dejará de usar esa expresión y hablará de «selección incorrecta de objetivo», recoge el diario estadounidense *The Hill*.
+Un caza F-16 estadounidense cayó el viernes sobre el estrecho de Ormuz. Irán no lo derribó. El Mando Central de Estados Unidos admitió el domingo que fue fuego amigo. Aviones como ese dan cobertura parcial a los barcos que intentan esquivar a los iraníes por aguas de Omán. Algunos son alcanzados igualmente y al sultanato «le toca a menudo limpiar los destrozos», describe el semanario británico *The Economist*.
 
-Entre los aliados de Washington en el Golfo, los reproches tampoco apuntan ya solo a Teherán. Irán restringió el paso hace nueve meses, en respuesta a los bombardeos de Estados Unidos e Israel. Desde entonces, la suerte de cada monarquía depende de la costa por la que puede sacar su petróleo y su gas. El Fondo Monetario Internacional (FMI) prevé que la economía de Catar caiga este año un 14,5%. La de Omán crecerá un 4,5%, lo que lleva al semanario británico *The Economist* a considerarlo el «ganador improbable» de la guerra. Sus vecinos, sin embargo, recelan de su diálogo con Teherán.
+Irán restringió el paso hace nueve meses, en respuesta a los bombardeos de Estados Unidos e Israel. Desde entonces, la suerte de cada monarquía del Golfo depende de la costa por la que puede sacar su petróleo y su gas. El Fondo Monetario Internacional (FMI) prevé que la economía de Catar caiga este año un 14,5%. La de Omán crecerá un 4,5%, lo que lleva al mismo semanario a considerarlo el «ganador improbable» de la guerra. Sus vecinos, sin embargo, recelan de su diálogo con Teherán.
 
 ## Catar y Dubái, los más golpeados
 
@@ -22,6 +22,8 @@ El sultanato comparte Ormuz con Irán, pero sus grandes puertos están fuera del
 
 Omán lleva décadas sin elegir bando. Esa posición le permitió mediar entre Washington y Teherán hasta horas antes de los bombardeos, pero no lo ha librado de los ataques. Los drones iraníes sobre sus puertos pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», según Gregory Aftandilian, del Arab Center de Washington.
 
+El principal frente de la guerra por el petróleo se ha trasladado, asimismo, a las aguas de Musandam, la península omaní que se adentra en el estrecho, informa Reuters. El centro marítimo que lidera la Marina estadounidense avisa de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
+
 ## El diálogo con Irán que incomoda a los vecinos
 
 Omán sostiene que Irán no es una amenaza existencial para el Golfo y que debe ser integrado, no aislado. Su ministro de Exteriores, Badr Albusaidi, pidió en octubre un pacto de no agresión entre las seis monarquías del Golfo, Irak e Irán. La idea de un Irán enemigo es, dijo, «la más dañina de las prioridades impuestas a la región desde fuera», recoge el digital *Middle East Eye*.
@@ -37,5 +39,3 @@ El recelo alcanza también a Baréin y Kuwait. A mediados de noviembre, mientras
 El columnista omaní Yahya al Aufi planteaba en el diario estatal *Oman Observer* si una política exterior «basada en la neutralidad, la ética y los principios humanitarios» puede seguir siendo eficaz. Su respuesta es que una región «asolada por las guerras y la inestabilidad» sigue necesitando una diplomacia de «neutralidad positiva».
 
 Fuera del sultanato también hay quien llega a esa conclusión. «Nada puede reemplazar a Ormuz; es una cuestión de geografía», dice al *Financial Times* Bader Al-Saif, profesor de la Universidad de Kuwait. «Hay que entenderse con todos los vecinos», concluye.
-
-Mientras ese entendimiento no llega, el frente se ha trasladado a aguas omaníes. El centro marítimo que lidera la Marina estadounidense avisa de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho», informa Reuters. Los barcos navegan por allí «bajo la cobertura parcial de aviones estadounidenses», describe *The Economist*. Algunos son alcanzados igualmente. A Omán, añade el semanario, «le toca a menudo limpiar los destrozos».
