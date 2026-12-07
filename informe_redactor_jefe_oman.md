@@ -6,9 +6,9 @@
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 898 |
+| Cuerpo | 922 (sobran 22) | 899 |
 | Citas | 60 palabras · 6,5% | 144 palabras · 16,0% |
-| Frases de más de 30 palabras | 13 | 1 (31 palabras, con cita) |
+| Frases de más de 30 palabras | 13 | 0 |
 
 No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos ni frases que empiecen por el verbo.
 
@@ -16,7 +16,7 @@ No hay dos puntos, comas antes de «y» entre oraciones, «según» para hechos 
 
 | Función | Párrafos |
 |---|---|
-| Gancho | §1: el F-16 derribado por fuego amigo sobre Ormuz |
+| Gancho | §1: el piloto del F-16 rescatado frente a Omán y el fuego amigo |
 | Opinión sobre el gancho y tema central | §2: Omán limpia los destrozos, es el «ganador improbable» y sus vecinos recelan |
 | Resumen de lo ocurrido | §3: la guerra, la restricción del paso y las cifras |
 | Contexto · **Un mapa económico redibujado** | §4-§5: Catar, Arabia Saudí y Emiratos, Dubái y el plan emiratí «cero Ormuz» |
@@ -32,7 +32,7 @@ Sakellariou y Gargash (menos nombres; para Gargash no hay medio local), Aramco, 
 
 ## Pendientes de la autora
 
-- **F-16**: solo resúmenes de CBS, NBC y *The Hill*. «Aviones como ese» se apoya en *The Economist*; las fuentes no dicen qué misión cumplía el avión.
+- **F-16**: el rescate es de *The New York Times*. Ese texto solo recoge el fuego amigo como versión iraní del sábado; la admisión del Mando Central el domingo sale de resúmenes de CBS, NBC y *The Hill*.
 - **Albusaidi en Cambridge y *Gulf News***: citas tomadas de resúmenes; cotejar con el texto del Ministerio de Exteriores omaní.
 - **Albusaidi en Doha**: el mensaje de X lo recogen Shafaqna y *Tehran Times*.
 - **NPR y Arab Center**: citas tomadas de resúmenes.
