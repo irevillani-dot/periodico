@@ -12,7 +12,7 @@ La guerra empezó en febrero con los bombardeos de Estados Unidos e Israel sobre
 
 La guerra ha dejado «una cicatriz permanente y ha redibujado el mapa económico del Golfo», concluye un informe de la aseguradora Allianz Trade que cita el diario británico *Financial Times*. El más expuesto es Catar, que tiene que sacar por Ormuz todo lo que exporta por mar. Como no puede vender su gas licuado, los ingresos del Estado se desplomaron un 42% en el primer semestre. Arabia Saudí y Emiratos Árabes Unidos están bloqueados solo a medias, porque ambos pueden sacar parte de su crudo por otro mar.
 
-La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad, que se resintió cuando un proyectil iraní impactó en su distrito financiero. Emiratos ha respondido con un plan para dejar de depender del estrecho, bautizado «cero Ormuz». «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», declaró su ministro de Comercio Exterior, Thani Al Zeyoudi, citado por el diario emiratí *The National*. El plan pasa por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
+La guerra ha golpeado a Dubái por otra vía. El emirato vive de atraer empresas y turistas con una promesa de seguridad, que se resintió cuando un proyectil iraní impactó en su distrito financiero. Ahora se bromea con que Emiratos forma parte del «Gran Teherán», cuenta al mismo diario un banquero. Emiratos ha respondido con un plan para dejar de depender del estrecho, bautizado «cero Ormuz». «Avanzamos hacia una dependencia cero de Ormuz, esté abierto o no», declaró su ministro de Comercio Exterior, Thani Al Zeyoudi, citado por el diario emiratí *The National*. El plan pasa por Omán, cuyo puerto de Sohar quedará unido por ferrocarril con Abu Dabi.
 
 ## Omán, la excepción del Golfo
 
@@ -20,7 +20,7 @@ Omán comparte Ormuz con Irán, pero sus grandes puertos están fuera del estrec
 
 La geografía no es lo único que lo distingue. Omán miró durante siglos al Índico y a África oriental, además del Golfo. La mayoría de los omaníes practica el ibadismo, una rama del islam que no es ni chií ni suní. Su población es por eso «menos susceptible» a los llamamientos sectarios, apunta Gregory Aftandilian, del Arab Center de Washington.
 
-La guerra, aun así, ha alcanzado a Omán. En marzo, varios drones incendiaron depósitos de combustible en los puertos de Duqm y Salalah y mataron a dos trabajadores extranjeros en Sohar. Teherán negó ser el autor, pero los ataques pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», sostiene Aftandilian. El principal frente contra los petroleros se ha trasladado a las aguas de la península omaní de Musandam, informa Reuters. El centro marítimo que lidera la Marina estadounidense avisa de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
+La guerra, aun así, ha alcanzado a Omán. En marzo, varios drones incendiaron depósitos de combustible en los puertos de Duqm y Salalah y mataron a dos trabajadores extranjeros en Sohar. Teherán negó ser el autor, pero los ataques pudieron ser «una advertencia de Irán a Omán para que no diera ningún apoyo a Estados Unidos», sostiene Aftandilian. El centro marítimo que lidera la Marina estadounidense avisa ahora de que «son muy probables nuevos ataques contra los petroleros que transiten por el lado omaní del estrecho».
 
 ## La neutralidad que incomoda a los vecinos
 
