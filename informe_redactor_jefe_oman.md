@@ -6,23 +6,19 @@
 
 | | Original | Corregida (segunda versión) |
 |---|---|---|
-| Cuerpo | 922 (sobran 22) | 898 |
-| Citas | 60 palabras · 6,5% | 169 palabras · 18,8% |
+| Cuerpo | 922 (sobran 22) | 1.093 (sobran 193) |
+| Citas | 60 palabras · 6,5% | 174 palabras · 15,9% |
 | Frases de más de 30 palabras | 13 | 1 (31 palabras, con cita) |
 
-En la corregida no hay dos puntos, comas antes de «y» entre oraciones ni frases que empiecen por el verbo. «Según» solo aparece para la interpretación de Aftandilian.
+**La extensión está pendiente.** La autora pidió completar primero la explicación (contexto de Omán, mediación, estrategia de Albusaidi, «cero Ormuz») y recortar después. Hay un dos puntos explicativo («Omán no rompe con nadie: deja que…»).
 
 ## Estructura
 
-Omán entraba en §5, desaparecía tres párrafos (Dubái) y volvía en §9. La tesis del titular no llegaba hasta el final de §8. La corregida la da en §2, atribuida a *The Economist*, y ordena la pieza en tres bloques:
+1. **La guerra que «ha redibujado el mapa económico del Golfo»**: Catar, Arabia Saudí y Emiratos, Dubái y el plan emiratí «cero Ormuz».
+2. **Omán, la excepción del Golfo y su «neutralidad positiva»**: los puertos, la historia y el ibadismo, la mediación y la guerra en sus aguas.
+3. **El diálogo con Irán que incomoda a los vecinos**: la propuesta de Albusaidi, Ormuz y la reunión de Doha, Washington, Baréin y Kuwait, y el cierre con Al-Saif.
 
-1. **Catar y Dubái, los más golpeados**: Catar, Arabia Saudí y Emiratos, Dubái.
-2. **Omán, la salida que tampoco está a salvo**: «cero Ormuz», los puertos, la neutralidad y el frente de Musandam.
-3. **El diálogo con Irán que incomoda a los vecinos**: la posición omaní, Washington, Baréin y Kuwait, la prensa omaní y el cierre con Al-Saif.
-
-**Entrada y cierre.** La pieza abre con el F-16 estadounidense derribado por fuego amigo sobre el estrecho, contado en tres frases, y lo enlaza con la cita de *The Economist*: a Omán «le toca a menudo limpiar los destrozos». Cierra con Al-Saif («Hay que entenderse con todos los vecinos»).
-
-Los tres ladillos cambian con los bloques. Titular y subtítulo no se tocan, salvo el punto final del subtítulo; las alternativas van en comentario.
+La entrada abre con el F-16 derribado por fuego amigo y lo enlaza con la cita de *The Economist* («le toca a menudo limpiar los destrozos»). Titular y subtítulo no se tocan, salvo el punto final del subtítulo.
 
 ## Discordancias con la fuente corregidas
 
@@ -52,3 +48,6 @@ Sakellariou completa (Bloomberg), «ganador improbable», «limpiar los destrozo
 - **Subtítulo**: «cierre del estrecho» no es exacto. Bloomberg cuenta que en noviembre las exportaciones se acercaron al nivel de preguerra.
 - ***Financial Times*** y *The Economist* salen tres veces cada uno. Si hay otra fuente para el 42% de Catar, conviene cambiarla.
 - **Contexto histórico y religioso**: las citas de NPR («ni chií ni suní») y del Arab Center («menos susceptible») salen de resúmenes de búsqueda y hay que cotejarlas. Para hacerles sitio salen la propuesta omaní para Ormuz, el oleoducto de Aramco y «hasta horas antes de los bombardeos».
+- **Gargash**: no aparece un medio local con la frase del «modelo de desarrollo»; la fuente sigue siendo el *Financial Times*.
+- **Albusaidi en Cambridge**: las citas («intrínsecamente inestable») salen de resúmenes; hay que cotejarlas con el texto del Ministerio de Exteriores omaní o con *Gulf News*.
+- **Recortes para volver a 900**: sobran 193 palabras. Candidatos: el párrafo de Arabia Saudí y Emiratos, Baréin y Kuwait, la pregunta y la respuesta de Al Aufi, y Musandam.
