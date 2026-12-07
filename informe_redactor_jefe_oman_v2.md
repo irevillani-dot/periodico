@@ -6,7 +6,7 @@
 
 | | Original | Corregida |
 |---|---|---|
-| Cuerpo | 933 (sobran 33) | 899 |
+| Cuerpo | 933 (sobran 33) | 897 |
 | Citas | 149 palabras · 16,0% | 142 palabras · 15,8% |
 | Frases de más de 30 palabras | 2 | 0 |
 
