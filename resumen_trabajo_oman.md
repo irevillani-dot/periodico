@@ -164,7 +164,7 @@ En la segunda ronda encontraron, entre otras cosas: medios sin cursiva, el ladil
 
 - El Word lleva control de cambios sobre tu texto y comentarios al margen. En cada versión comprobé que, rechazando todos los cambios, sale el original exacto.
 - Ajusté `herramientas/build_tracked.js` para que admitiera párrafos solo insertados.
-- Unos 35 commits en la rama `claude/great-goldberg-7ujexm`. No hay *pull request*.
+- Unos 30 commits en la rama `claude/great-goldberg-7ujexm`. No hay *pull request*.
 
 ---
 
