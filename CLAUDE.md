@@ -29,6 +29,19 @@ Candidatos habituales a recorte:
 
 Se conserva todo lo que sostiene la tesis y las citas más fuertes.
 
+## El ángulo y el desarrollo, con más pegada
+
+Comentario de Mario tras publicar la pieza de Omán (10 de diciembre de 2026), transmitido por la autora: **el ángulo y el desarrollo tienen que tener más pegada** («un po' più di punch»). Él precisó el ángulo y añadió contenido al publicar.
+
+Lo que sigue es nuestra lectura de ese comentario, sacada de comparar lo enviado con lo publicado (`analisis_publicado_oman.md`):
+
+- **Un ángulo, dicho en una frase antes de escribir.** Tiene que caber en el titular y en el subtítulo. En Omán enviamos dos a la vez (la guerra divide al Golfo y el diálogo con Irán incomoda); Mario dejó uno: Omán aspira a ser el nuevo centro logístico del Golfo.
+- **El ángulo se elige por lo que cambia para el lector**, no por lo que más fuentes tenemos. Entre un ángulo económico concreto y uno diplomático difuso, el concreto.
+- **Cada bloque empuja la tesis.** El desarrollo responde a «¿y eso qué supone?» con datos (tráfico portuario +28%, deuda del 68% al 30%), no con más reacciones. Lo que no empuja la tesis, fuera.
+- **Los datos que sostienen el ángulo no se recortan para caber en 900 palabras.** Antes se cae un país, una reacción o una cita.
+- **El cierre remata el ángulo**: una paradoja o una consecuencia que vuelve a la entrada, aunque sea sin cita.
+- **El redactor jefe lo comprueba en la primera entrega**: escribe el ángulo en una frase al principio del informe y dice qué párrafos no lo sirven.
+
 ## Reglas innegociables
 
 - **La estructura es una plantilla fija**: titular, subtítulo, ladillos y orden de los párrafos no se mueven, no se fusionan y no se reescriben. Como mucho, una coma o una cursiva. Nunca reestructurar.
