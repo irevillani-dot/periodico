@@ -72,3 +72,31 @@ Comparación entre lo que se envía y lo que sale en *Página Internacional*. To
 ### Ortotipografía
 - **Cursiva también para *ONU Noticias***, como portal de noticias.
 - **«el pasado domingo»** en lugar de «el domingo pasado».
+
+## Omán (publicada el 10 de diciembre de 2026)
+
+«Omán, el «ganador improbable» de la guerra en Irán». Enviado: 900 palabras de cuerpo y 15,9% de citas. Publicado: 1.168 (+30%) y 8,3% de citas. Se conserva el 52% de las palabras enviadas. Análisis completo en `analisis_publicado_oman.md`.
+
+### Ángulo, titular y ladillos
+- **Cambia el ángulo**: de «la guerra divide al Golfo y el diálogo con Irán incomoda» a «Omán aspira a ser el nuevo centro logístico del Golfo». El ángulo se decide antes de escribir y va en titular y subtítulo.
+- **Titular con la tesis citada de un medio**: «ganador improbable» (*The Economist*). Cae «Cero Ormuz», que era un plan de otro país.
+- **Cuatro ladillos**, uno en forma de pregunta («¿Quién controlará Ormuz?») y otro sacado de una cita («El arte de entenderse con todos»).
+
+### Lo que añade
+- **Datos que habíamos recortado para caber en 900**: tráfico portuario (+28%), oleoducto saudí a Duqm, tren Abu Dabi-Sohar, deuda del 68% al 30%, economía no petrolera del 3,1% al 1,4%. Si un dato sostiene la tesis, se queda aunque la pieza se alargue.
+- **Explicaciones para el lector**: «el régimen de los ayatolás», «la federación de siete emiratos que incluye a Dubái y Abu Dabi», «sus principales fuentes de ingresos».
+
+### Lo que quita
+- **Lo no verificado**: fuego amigo del F-16, cita de Al Zeyoudi, *Kuwait Times*, detalle de los ataques de marzo. Mejor no incluirlo.
+- **Reacciones de terceros** que no sostienen el ángulo: el párrafo de Baréin y Kuwait.
+- **La cita vulgar de Trump**, que pasa a paráfrasis.
+
+### Citas y frases
+- **Prefiere explicar a citar**: 8,3% de citas. El 15% es nuestro mínimo, no el suyo.
+- **Frases largas**: ocho pasan de 30 palabras, con un máximo de 42. Cinco usos de dos puntos explicativos.
+- **«Pero» y «Sin embargo» al principio de frase**, tres veces cada uno.
+- **Fecha absoluta** («el 4 de diciembre») cuando la pieza sale varios días después del hecho.
+
+### Cierre
+- **Síntesis propia, sin cita, que vuelve a la entrada**: «Esa es la paradoja del «ganador improbable»… un Golfo en paz». La cita de Al-Saif sube al bloque emiratí, como réplica al plan.
+
