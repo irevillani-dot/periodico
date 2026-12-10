@@ -30,6 +30,6 @@ Los monos sirven para probar fármacos, pero hay quien se opone a que se usen. L
 
 ## El rechazo de los vecinos de Bainbridge
 
-En Bainbridge, la promesa de cientos de empleos no bastó para convencer a los vecinos. «Vamos a tener delante una selva: ruido, peste y la posibilidad de enfermedades», protestaba ante la misma cadena Penny Reynolds, que vive frente al terreno. La oposición contó con el apoyo de la organización animalista PETA. Ese mismo año, la autoridad local de desarrollo se echó atrás. «Sentíamos que la división y el malestar en la comunidad pesaban más que el beneficio del proyecto», justificó su director, Rick McCaskill. La empresa la demandó y el pleito sigue abierto.
+En Bainbridge, la promesa de cientos de empleos no bastó para convencer a los vecinos. «Vamos a tener delante una selva: ruido, peste y la posibilidad de enfermedades», protestaba ante la misma cadena Penny Reynolds, que vive frente al terreno. La oposición contó con el apoyo de la organización animalista PETA. En 2024, la autoridad local de desarrollo se echó atrás. «Sentíamos que la división y el malestar en la comunidad pesaban más que el beneficio del proyecto», justificó su director, Rick McCaskill. La empresa la demandó y el pleito sigue abierto.
 
 Lonsdale tiene clara su respuesta al dilema moral. «¿Preferirías salvar a tu hermano o al mono?», planteó en mayo en un pódcast, recoge *Forbes*. «No es malvado… es prohumano».
