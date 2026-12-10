@@ -2,9 +2,11 @@
 
 **La escasez de macacos de laboratorio convierte su cría en un frente más de la rivalidad entre Estados Unidos y China**
 
-Ningún fármaco nuevo llega a probarse en personas sin haber pasado antes por un animal y, en los medicamentos más complejos, ese animal es casi siempre un macaco. Estados Unidos dependía de China para conseguirlos, hasta que Pekín dejó de venderlos. Desde entonces, los monos de laboratorio han pasado a ser un recurso estratégico. «¿Podría decidirse con monos el futuro de la competencia entre grandes potencias en biotecnología?», se preguntaba en julio el boletín especializado en China *ChinaTalk*.
+La carta que recibieron en 2024 los vecinos de Bainbridge, un pueblo del sur de Georgia, dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus futuros inquilinos iban a ser 30.000 macacos, el doble de los habitantes del pueblo. Los vecinos se organizaron contra el proyecto, cuenta la revista *Forbes*.
 
-Uno de los que quieren acabar con esa dependencia es Joe Lonsdale, cofundador de la tecnológica de defensa Palantir. Su fondo es el principal inversor de Safer Human Medicine, una empresa emergente que planea criar 30.000 macacos en suelo estadounidense, cuenta la revista *Forbes*. «Estados Unidos necesita un suministro nacional fiable de primates para investigación, que ayude a acelerar las curas para nuestros hijos», declaró Lonsdale a la revista. A su juicio, las normas éticas en el cuidado de los animales «solo son realmente posibles en suelo nacional o aliado».
+Esos macacos se han convertido en un recurso estratégico. Ningún fármaco nuevo llega a probarse en personas sin haber pasado antes por un animal y, en los medicamentos más complejos, ese animal es casi siempre un mono. Estados Unidos dependía de China para conseguirlos, hasta que Pekín dejó de venderlos. «¿Podría decidirse con monos el futuro de la competencia entre grandes potencias en biotecnología?», se preguntaba en julio el boletín especializado en China *ChinaTalk*.
+
+Detrás del criadero está Safer Human Medicine, una empresa emergente cuyo principal inversor es el fondo de Joe Lonsdale, cofundador de la tecnológica de defensa Palantir. «Estados Unidos necesita un suministro nacional fiable de primates para investigación, que ayude a acelerar las curas para nuestros hijos», declaró Lonsdale a *Forbes*. A su juicio, las normas éticas en el cuidado de los animales «solo son realmente posibles en suelo nacional o aliado».
 
 ## El cuello de botella de los nuevos fármacos
 
@@ -28,6 +30,6 @@ El problema es que China tampoco tiene ya monos de sobra. El auge de su industri
 
 La empresa de Harkness quiere cubrir ese hueco con monos criados en Estados Unidos. Su web ofrece cría, importación, cuarentena y alojamiento de primates para otros laboratorios, que son los que hacen los ensayos. «Nos centramos exclusivamente en la cría de primates y en la cadena de suministro. Creemos que ahora mismo es el componente más crítico del desarrollo de fármacos», asegura Harkness.
 
-Para su gran criadero, la empresa eligió Bainbridge, un pueblo del sur de Georgia. La carta que recibieron los vecinos en 2024 dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus inquilinos iban a doblar en número a los habitantes. La promesa de cientos de empleos, sin embargo, no bastó. «Vamos a tener delante una selva: ruido, peste y la posibilidad de enfermedades», protestaba ese año ante NBC News Penny Reynolds, que vive frente al terreno. Con el apoyo de la organización animalista PETA, la oposición logró que la autoridad local de desarrollo se echara atrás. La empresa la demandó y el pleito sigue abierto.
+En Bainbridge, sin embargo, la promesa de cientos de empleos no bastó. «Vamos a tener delante una selva: ruido, peste y la posibilidad de enfermedades», protestaba en 2024 ante NBC News Penny Reynolds, que vive frente al terreno. La oposición contó con el apoyo de la organización animalista PETA. Ese mismo año, la autoridad local de desarrollo se echó atrás. La empresa la demandó y el pleito sigue abierto.
 
 Lonsdale tiene clara su respuesta al dilema moral. «¿Preferirías salvar a tu hermano o al mono?», planteó en mayo en un pódcast, recoge *Forbes*. «No es malvado… es prohumano».
