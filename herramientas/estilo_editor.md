@@ -102,3 +102,4 @@ Comparación entre lo que se envía y lo que sale en *Página Internacional*. To
 
 ### Comentario de Mario
 - **El ángulo y el desarrollo tienen que tener más pegada** («un po' più di punch»), transmitido por la autora el 10 de diciembre de 2026. Nuestra lectura y las reglas que salen de ahí están en `CLAUDE.md`, apartado «El ángulo y el desarrollo, con más pegada».
+- **Más periodístico y menos académico** («più giornalistico e meno accademico»), del mismo día.

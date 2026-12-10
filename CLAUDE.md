@@ -33,6 +33,8 @@ Se conserva todo lo que sostiene la tesis y las citas más fuertes.
 
 Comentario de Mario tras publicar la pieza de Omán (10 de diciembre de 2026), transmitido por la autora: **el ángulo y el desarrollo tienen que tener más pegada** («un po' più di punch»). Él precisó el ángulo y añadió contenido al publicar.
 
+Precisión del mismo día: **el texto tiene que ser más periodístico y menos académico** («più giornalistico e meno accademico»).
+
 Lo que sigue es nuestra lectura de ese comentario, sacada de comparar lo enviado con lo publicado (`analisis_publicado_oman.md`):
 
 - **Un ángulo, dicho en una frase antes de escribir.** Tiene que caber en el titular y en el subtítulo. En Omán enviamos dos a la vez (la guerra divide al Golfo y el diálogo con Irán incomoda); Mario dejó uno: Omán aspira a ser el nuevo centro logístico del Golfo.
@@ -40,6 +42,12 @@ Lo que sigue es nuestra lectura de ese comentario, sacada de comparar lo enviado
 - **Cada bloque empuja la tesis.** El desarrollo responde a «¿y eso qué supone?» con datos (tráfico portuario +28%, deuda del 68% al 30%), no con más reacciones. Lo que no empuja la tesis, fuera.
 - **Los datos que sostienen el ángulo no se recortan para caber en 900 palabras.** Antes se cae un país, una reacción o una cita.
 - **El cierre remata el ángulo**: una paradoja o una consecuencia que vuelve a la entrada, aunque sea sin cita.
+- **Periodístico, no académico** (nuestra lectura):
+  - se cuenta qué pasa y qué supone, con hechos, cifras y actores que hacen cosas, antes que conceptos («arquitectura de seguridad», «neutralidad positiva») o citas de expertos y centros de estudios encadenadas;
+  - los verbos van en activa y con sujeto concreto («Arabia Saudí estudia construir un oleoducto»), no en fórmulas abstractas;
+  - la noticia y lo último van delante; el contexto histórico, en una o dos frases;
+  - las citas se eligen por su fuerza, no por su autoridad: pocas, y que digan algo que el redactor no puede decir mejor;
+  - cada párrafo se puede resumir en una frase que empiece por un actor y un verbo.
 - **El redactor jefe lo comprueba en la primera entrega**: escribe el ángulo en una frase al principio del informe y dice qué párrafos no lo sirven.
 
 ## Reglas innegociables
