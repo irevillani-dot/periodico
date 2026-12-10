@@ -39,8 +39,8 @@ Lo que sigue es nuestra lectura de ese comentario, sacada de comparar lo enviado
 
 - **Un ángulo, dicho en una frase antes de escribir.** Tiene que caber en el titular y en el subtítulo. En Omán enviamos dos a la vez (la guerra divide al Golfo y el diálogo con Irán incomoda); Mario dejó uno: Omán aspira a ser el nuevo centro logístico del Golfo.
 - **El ángulo se elige por lo que cambia para el lector**, no por lo que más fuentes tenemos. Entre un ángulo económico concreto y uno diplomático difuso, el concreto.
-- **Cada bloque empuja la tesis.** El desarrollo responde a «¿y eso qué supone?» con datos (tráfico portuario +28%, deuda del 68% al 30%), no con más reacciones. Lo que no empuja la tesis, fuera.
-- **Los datos que sostienen el ángulo no se recortan para caber en 900 palabras.** Antes se cae un país, una reacción o una cita.
+- **Cada bloque empuja la tesis.** El desarrollo responde a «¿y eso qué supone?» con datos (tráfico portuario +28%, deuda del 68% al 30%) o con reacciones, que también pueden servir. El criterio es si empujan el ángulo, no de qué tipo son: una reacción entra si lo confirma, lo matiza o lo contradice; sale si solo añade otro país a la lista. Lo que no empuja la tesis, fuera.
+- **Lo que sostiene el ángulo, sea dato o reacción, no se recorta para caber en 900 palabras.** Antes se cae lo que no lo sirve.
 - **El cierre remata el ángulo**: una paradoja o una consecuencia que vuelve a la entrada, aunque sea sin cita.
 - **Periodístico, no académico** (nuestra lectura):
   - se cuenta qué pasa y qué supone, con hechos, cifras y actores que hacen cosas, antes que conceptos («arquitectura de seguridad», «neutralidad positiva») o citas de expertos y centros de estudios encadenadas;
