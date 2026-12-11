@@ -2,7 +2,7 @@
 
 **La escasez de macacos de laboratorio convierte su cría en un frente más de la rivalidad entre Estados Unidos y China**
 
-La carta que se envió en 2024 a los residentes de Bainbridge, un pueblo del sur de Georgia, dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus inquilinos iban a ser macacos. El criadero iba a alojar hasta 30.000 animales, el doble de los habitantes del pueblo, cuentan la revista *Forbes* y la cadena NBC News. La idea no tuvo mucho éxito entre los vecinos.
+La carta que se envió en 2024 a los residentes de Bainbridge, un pueblo del sur de Georgia, dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus inquilinos iban a ser macacos. El criadero iba a alojar hasta 30.000 animales, el doble de los habitantes del pueblo, cuentan la revista *Forbes* y la cadena NBC News. La idea no tuvo mucho éxito entre los vecinos, que se movilizaron hasta dejar el proyecto paralizado.
 
 Detrás del criadero está Safer Human Medicine, una *startup* cuyo principal inversor es el fondo de Joe Lonsdale, cofundador de la tecnológica de defensa Palantir. «Estados Unidos necesita un suministro nacional fiable de primates para investigación que ayude a acelerar el descubrimiento de curas para nuestros hijos», declaró Lonsdale a la revista. Ese suministro dependía hasta hace poco de China. Los dos países compiten por desarrollar los fármacos del futuro y la biotecnología china crece con la ambición de rivalizar con la estadounidense, explica Bloomberg. Para hacerlo, ambas industrias necesitan los mismos monos.
 
