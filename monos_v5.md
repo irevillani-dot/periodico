@@ -2,9 +2,9 @@
 
 **La escasez de macacos de laboratorio convierte su cría en un frente más de la rivalidad entre Estados Unidos y China**
 
-La carta que llegó en 2024 a los buzones de Bainbridge, un pueblo del sur de Georgia, dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus inquilinos iban a ser 30.000 macacos, el doble de los habitantes de Bainbridge. Los vecinos no quisieron a esos inquilinos y se organizaron hasta frenar el proyecto, cuenta la revista *Forbes*.
+La carta que llegó en 2024 a los buzones de Bainbridge, un pueblo del sur de Georgia, dibujaba una sala de juegos con juguetes, un árbol y grandes ventanales. Sus inquilinos iban a ser macacos. El criadero, previsto en unas 80 hectáreas de terreno, llegaría a alojar 30.000, el doble de los habitantes del pueblo, cuenta la revista *Forbes*. La idea no tuvo mucho éxito entre los vecinos.
 
-Detrás del criadero está Safer Human Medicine, una empresa emergente cuyo principal inversor es el fondo de Joe Lonsdale, cofundador de la tecnológica de defensa Palantir. «Estados Unidos necesita un suministro nacional fiable de primates para investigación, que ayude a acelerar el descubrimiento de tratamientos para nuestros hijos», declaró Lonsdale a *Forbes*. Para el inversor, un país que quiere seguir probando sus propios medicamentos no puede dejar en manos extranjeras los animales que necesita. Por eso la empresa quiere criar en suelo estadounidense los monos que los laboratorios ya no consiguen fuera.
+Detrás del criadero está Safer Human Medicine, una *startup* cuyo principal inversor es el fondo de Joe Lonsdale, cofundador de la tecnológica de defensa Palantir. «Estados Unidos necesita un suministro nacional fiable de primates para investigación, que ayude a acelerar el descubrimiento de tratamientos para nuestros hijos», declaró Lonsdale a *Forbes*. Para el inversor, un país que quiere seguir probando sus propios medicamentos no puede dejar en manos extranjeras los animales que necesita. Por eso la empresa quiere criar en suelo estadounidense los monos que los laboratorios ya no consiguen fuera.
 
 ## Los macacos, «las tierras raras de la biotecnología»
 
