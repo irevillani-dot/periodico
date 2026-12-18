@@ -4,7 +4,7 @@
 
 | | Original (v2) | Corregida |
 |---|---|---|
-| Cuerpo | 805 palabras | 806 palabras |
+| Cuerpo | 805 palabras | 805 palabras |
 | Frases de más de 30 palabras | 0 | 0 |
 
 El porcentaje de citas no se ha tenido en cuenta, por indicación de la autora. Rechazando todos los cambios del Word se obtiene el original exacto.
