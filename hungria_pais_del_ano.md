@@ -2,7 +2,7 @@
 
 **La prensa independiente húngara celebra el premio de *The Economist*, pero avisa del déficit y del poder que acumula Péter Magyar, mientras los medios afines a Orbán lo acusan de plegarse a Bruselas**
 
-Hungría merece el premio, pero lo que necesita ahora es volver a la normalidad. Así recibe el portal independiente *Telex* la decisión de *The Economist*, que el jueves pasado eligió a Hungría país del año. El semanario británico distingue cada diciembre al Estado que más ha mejorado en doce meses. Esta vez premia a los votantes que en abril desalojaron a Viktor Orbán tras 16 años en el poder. Su sucesor, el conservador Péter Magyar, «está lejos de ser perfecto», admite la revista, pero su Gobierno se ha movido rápido para reanimar una democracia malherida.
+«El Tisza se desborda», prometía en campaña el partido de Péter Magyar, que toma su nombre del segundo río de Hungría. Ocho meses después de que esa crecida arrastrara a Viktor Orbán, *The Economist* eligió el jueves pasado a Hungría país del año. El portal independiente *Telex* da el premio por merecido, pero advierte de que ahora toca volver al cauce de la normalidad. El semanario británico distingue cada diciembre al Estado que más ha mejorado en doce meses. Esta vez premia a los votantes que en abril desalojaron a Orbán tras 16 años en el poder. Magyar, su sucesor conservador, «está lejos de ser perfecto», admite la revista, pero su Gobierno se ha movido rápido para reanimar una democracia malherida.
 
 El primer ministro respondió en Facebook con una frase pensada para sus votantes. «Para los analistas extranjeros y para *The Economist*, el país del año 2026 ha sido Hungría. Para mí, la “persona del año” ha sido el pueblo húngaro», escribió Magyar. La prensa de su país ha aprovechado el galardón para hacer balance de sus siete meses de mandato. El resultado depende de quién lo firme.
 
@@ -12,7 +12,7 @@ El logro que nadie discute es el dinero. Magyar anunció que este miércoles lle
 
 El economista Péter Ákos Bod, expresidente del banco central, considera ese desbloqueo un «éxito indudable» del Gobierno. En una tribuna publicada en *Telex*, Bod recuerda que las agencias de calificación estaban a punto de rebajar la nota de la deuda húngara antes de las elecciones. Después retiraron la amenaza. El politólogo Dániel Róna añade en el mismo portal que el forinto se ha estabilizado y que financiar la deuda resulta hoy más barato.
 
-Los sondeos acompañan al Ejecutivo. El Tisza, el partido de Magyar, alcanza el 71% entre los votantes decididos en el último sondeo del instituto Závecz, frente al 18% del Fidesz de Orbán.
+Los sondeos acompañan al Ejecutivo. El Tisza alcanza el 71% entre los votantes decididos en el último sondeo del instituto Závecz, frente al 18% del Fidesz de Orbán.
 
 ## Un déficit heredado y un líder sin contrapesos
 
