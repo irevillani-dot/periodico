@@ -56,4 +56,6 @@ Citas en el original y dónde están. Las traducciones del húngaro son propias.
 1. «cerca de 10.000 millones de euros»: conversión propia de 3,7 billones de forintos.
 2. «este miércoles» (23 de diciembre) y «el jueves pasado» dependen del día de publicación.
 3. Bod como «expresidente del banco central» (1991-1994): dato de memoria, no está en la tribuna.
+5. «Justo lo que habría hecho el partido de Orbán» es estilo indirecto de *The Economist* sobre lo que dice Áron Demeter, no una cita literal suya.
+6. Eslogan «Árad a Tisza» y origen del nombre del partido: de memoria, sin fuente consultada.
 4. La frase de los editores de *The Economist* sale de la traducción de 444; el artículo de *The Economist* no se ha podido abrir desde aquí.
