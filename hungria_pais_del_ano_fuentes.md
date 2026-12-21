@@ -38,6 +38,17 @@ Citas en el original y dónde están. Las traducciones del húngaro son propias.
 - **Magyar Nemzet (12/2026)**, ayudas a 444, Partizán y Átlátszó gestionadas por el Open Society Institute de Sofía (no usado): https://magyarnemzet.hu/belfold/2026/12/szofiabol-johet-a-penzeso-a-magyarorszagi-mediumokra-korabban-a-partizannak-es-a-444-nek-is-jutott-a-tamogatasbol
 - **Magyar Hírlap (18/12)** solo reproduce el resumen de agencia del premio. No he encontrado comentario propio sobre el premio en Magyar Nemzet, Mandiner ni Origo.
 
+## Prensa internacional
+- ***The Economist*, «Hungary's government is off to a decent start. But Peter Magyar knows it will only get harder» (3/12, Budapest)**, texto facilitado por la autora: https://www.economist.com/europe/2026/12/03/hungarys-government-is-off-to-a-decent-start
+  - Sondeos: el Tisza ganó con el 53 % en abril y ahora está en el 64 %.
+  - Fondos: antes de fin de año la UE enviará casi todos los 10.000 millones de euros del fondo de recuperación congelados por la «staggering corruption» del Gobierno de Orbán.
+  - Hitos: Bruselas fijó 27 hasta finales de agosto. «We met 26.5 of them», dice Márton Hajdu, diputado del Tisza con 20 años en las instituciones europeas. Hubo conversaciones preparatorias secretas en Bruselas meses antes de las elecciones.
+  - Corrupción: «Operation Cleansing Fire», lanzada en junio. Destitución del presidente Tamás Sulyok y de cuatro jueces del Constitucional, entre ellos su presidente, Péter Polt. Detenidos un exministro de Cultura (presunto mal uso de 47 millones de euros) y un exministro de Desarrollo Nacional (presuntos sobornos por 32 millones); ambos lo niegan. Casi 20 millones en efectivo hallados en bosques y almacenes.
+  - Problemas: «many ministries are barely functioning owing to a shortage of skilled staff». En mayo se cesó a los secretarios de Estado de los 12 ministerios, que además pasaron a ser 16.
+  - Amnistía Internacional (Áron Demeter), balance mixto: no restringe su trabajo, ratificará el Convenio de Estambul y ha suavizado las normas del aborto, pero aprueba leyes con prisa y echó a Sulyok con una enmienda constitucional a medida, «just what Mr Orban's party would have done».
+  - Economía: «Next year the biggest challenge will be the economy». Déficit previsto del 7,3 % del PIB este año frente al 3 % exigido para entrar en el euro en 2030. Crecimiento previsto del 2,8 % en 2027, frente al 1,2 % de la zona euro. Péter Virovácz (ING): Hungría «could one day be the new Poland».
+  - Ojo: da el 64 % al Tisza; el borrador usa el 71 % entre votantes decididos del sondeo de Závecz que recoge *Telex*.
+
 ## Contexto
 - Carnegie, «How Is Hungary's New Government Doing?» (9/2026): acuerdo de 16.400 millones con la Comisión, cierre de la Oficina de Protección de la Soberanía, salida forzada del presidente Sulyok, límite de ocho años para el primer ministro. https://carnegieendowment.org/research/2026/09/how-is-hungarys-new-government-doing
 
