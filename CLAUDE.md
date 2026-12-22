@@ -41,7 +41,7 @@ Se conserva todo lo que sostiene la tesis y las citas más fuertes.
 0. **Estilo en la primera entrega**: el informe dice cuántas frases pasan de 30 palabras en el original y en la corregida. Es orientativo: Mario admite alguna de hasta unas 35, pero no frases de cuatro o cinco líneas. Confirma también que no hay abuso de dos puntos ni comas antes de «y» entre oraciones.
 0b. **Estructura clara para el lector, desde la primera entrega**: el texto tiene que entenderse a la primera. El redactor jefe lo comprueba siempre, aunque la autora no lo pida:
    - un tema o un actor por bloque (por ejemplo, todo lo de la federación junto y todo lo de Rusia junto), sin ir y volver entre ellos;
-   - la tesis en el primer o segundo párrafo, dicha en una frase;
+   - **la tesis, clara y fuerte**: una sola afirmación discutible, dicha en una frase en el primer o segundo párrafo y atribuida a un medio. Un balance («logros y retos», «pros y contras») no es una tesis. El titular, la entrada y el cierre dicen lo mismo, y cada bloque la sostiene o la matiza; lo que no lo hace se recorta. Antes de escribir se formula en una línea («Hungría ha cambiado de Gobierno, pero no de sistema») y, si no sale, falta ángulo. Lo pidió Mario en la pieza de Hungría, país del año («habría ganado con una tesis más clara»);
    - cada dato una sola vez (si aparece en dos párrafos, se queda donde explica algo y se quita del otro);
    - la misma fórmula de enlace no se repite pegada (Mario usa «se suma» y «se añade», pero en párrafos distintos);
    - cada escándalo, cifra o cita con su fuente y sin mezclar dos casos parecidos (dopaje de un Estado frente a corrupción de una federación).

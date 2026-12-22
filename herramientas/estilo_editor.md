@@ -72,3 +72,12 @@ Comparación entre lo que se envía y lo que sale en *Página Internacional*. To
 ### Ortotipografía
 - **Cursiva también para *ONU Noticias***, como portal de noticias.
 - **«el pasado domingo»** en lugar de «el domingo pasado».
+
+## Hungría, país del año (enviada el 22 de diciembre de 2026)
+
+Comentario de Mario al recibirla: «Habría ganado quizá con una tesis más clara, pero bien dentro de todo».
+
+- **Lo que falló**: la pieza repartía el espacio entre logros, retos y críticas del Fidesz sin decantarse. La entrada decía que el premio era merecido y que tocaba volver a la normalidad, que es un balance y no una afirmación.
+- **La lección**: la tesis es una frase que alguien podría discutir, va arriba y manda sobre todo lo demás. El enfoque que se pide («retos superados y pendientes») es el tema, no la tesis; la tesis es lo que la pieza concluye sobre ese tema.
+- **Cómo se comprueba**: titular, primera frase y cierre deben poder leerse seguidos y decir lo mismo. Cada ladillo responde a la tesis.
+
