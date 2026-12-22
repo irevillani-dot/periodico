@@ -22,4 +22,8 @@ A diferencia de Kenia y Nigeria, Ghana ofrece desde 2016 la nacionalidad a quien
 
 Benín sigue el mismo camino desde 2024. Entre sus nuevos ciudadanos figura el diputado francés Olivier Serva, cuenta *Jeune Afrique*. Serva presentó su decisión como una protesta contra el clima xenófobo en Francia. «Estoy orgulloso también de ser africano», declaró.
 
-Con o sin apoyo oficial, la vida diaria tiene carencias. Desde Lagos, Tomi Akintemi cita el acceso a la electricidad, la inseguridad y la falta de una sanidad gratuita. Por eso algunos dan marcha atrás, cuenta *The Guardian*. Una nigeriana que había vuelto tras diez años en Canadá regresó allí a los seis meses, cuando su hija pequeña enfermó de malaria, relata *New Lines Magazine*. Akintemi, por su parte, hace un balance positivo. «Siento que estoy prosperando y creciendo», asegura. «Pero es importante reconocer las dos caras: te puede encantar vivir aquí sin fingir que todo es perfecto».
+## El día a día tras el regreso
+
+Con o sin apoyo oficial, la vida diaria tiene carencias. Desde Lagos, Tomi Akintemi cita el acceso a la electricidad, la inseguridad y la falta de una sanidad gratuita. Por eso algunos dan marcha atrás, cuenta *The Guardian*. Una nigeriana que había vuelto tras diez años en Canadá regresó allí a los seis meses, cuando su hija pequeña enfermó de malaria, relata *New Lines Magazine*.
+
+Akintemi, por su parte, hace un balance positivo. «Siento que estoy prosperando y creciendo», asegura. «Pero es importante reconocer las dos caras: te puede encantar vivir aquí sin fingir que todo es perfecto».
