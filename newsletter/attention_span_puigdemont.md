@@ -20,9 +20,9 @@ A historian whose lecture I attended that week, **[NOME DEL PROFESSORE, UNIVERSI
 
 ## The Scottish mirror
 
-More than one person in the crowd brought up Scotland, which was allowed to vote. The comparison only goes so far. Scotland's referendum, in 2014, was agreed with London. Catalonia's was held against a constitution that proclaims the "indissoluble unity" of Spain, and about 2.3 million people voted as police tried to stop them.
+More than one person in the crowd brought up Scotland, which was allowed to vote. The comparison only goes so far: Scotland's 2014 referendum was agreed with London, while Catalonia's was held against a constitution that proclaims the "indissoluble unity" of Spain. Support differs too. Around half of Scots back independence, against 43% of Catalans in the latest official survey, and Puigdemont himself asked for a "look to the future" that could reach the young and the newly arrived.
 
-Scotland has also kept its future voters. Polls there put support for independence at around half, and it is strongest among the young. In Catalonia the picture is reversed. The latest survey by the Catalan government's polling institute found 43% for independence and 50% against, with strong support falling to 19% among those aged 18 to 24. **[VERIFICA: il 19% sulle tabelle del CEO.]** Puigdemont seemed to know it. He asked for a "look to the future" that could reach the young and the newly arrived.
+I compared the two movements in more detail for *The National*: **[TITOLO E LINK DELL'ARTICOLO]**.
 
 ## The Catalonia he found
 
