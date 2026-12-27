@@ -8,7 +8,7 @@ In October, on the day Spain's courts cleared the way for Carles Puigdemont to c
 
 Most of the heads around me were grey. A woman in her seventies and her son gave me the answer I heard from almost everyone I stopped: they had come for the history, because today is a historic day.
 
-As president of Catalonia, Puigdemont held an independence referendum in October 2017 that Spanish courts had ruled illegal. He declared independence weeks later and left for Belgium before he could be arrested. In late November, Spain's Supreme Court applied a 2024 amnesty law and closed the last case against him.
+As president of Catalonia, Puigdemont held an independence referendum in October 2017 that Spanish courts had ruled illegal. The movement was then at its peak. Pro-independence parties held a majority of seats in the Catalan parliament, hundreds of thousands of people had marched every September since 2012, and Madrid had refused to negotiate a vote. When police tried to stop the referendum by force, its leaders hoped Europe would step in. It did not. Puigdemont declared independence weeks later and left for Belgium before he could be arrested. In late November, Spain's Supreme Court applied a 2024 amnesty law and closed the last case against him.
 
 He spoke to about 8,000 people, according to the Catalan police. "There is a country and we are still here standing," he said. He apologised for "not having been able" to make independence real and asked the divided pro-independence parties to unite.
 
